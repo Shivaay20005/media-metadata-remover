@@ -1,0 +1,17 @@
+# MetadaMedia — all crawlers welcome.
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://shivaay20005.github.io/media-metadata-remover/sitemap.xml

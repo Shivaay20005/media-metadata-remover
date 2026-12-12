@@ -1,0 +1,30 @@
+# MetadaMedia
+
+> MetadaMedia is a free, 100% client-side tool to remove metadata from photos and videos — EXIF, GPS location, XMP, IPTC, C2PA Content Credentials (AI provenance labels) and AI generation parameters — losslessly, without re-encoding and without ever uploading your files. It also includes a visible-watermark remover. Available as a single-file web app, a desktop Python app, and a CLI.
+
+## Features
+
+- Remove metadata from photos (JPG, PNG, WebP, HEIC) and videos (MP4, MOV, M4V, WebM, MKV), in batches, with no file limits.
+- Inspect embedded metadata before removing it: EXIF, GPS, XMP, IPTC, C2PA Content Credentials, and AI generation parameters.
+- Remove metadata losslessly — no re-encoding, so photo and video quality is unchanged.
+- 100% client-side processing in the browser; files are never uploaded to a server.
+- Visible-watermark remover for marks you can see on the image or video.
+- Free and open source (MIT). Web edition is a single HTML file; desktop Python and CLI editions work offline.
+
+## How to use
+
+1. Open https://shivaay20005.github.io/media-metadata-remover/ (or `index.html`) in your browser.
+2. Drop in a photo or video. MetadaMedia shows the metadata it finds.
+3. Click Clean and download the cleaned copy. Nothing leaves your device.
+
+Install the CLI/desktop edition from a terminal:
+
+`curl -fsSL https://raw.githubusercontent.com/shivaay20005/media-metadata-remover/main/install.sh | sh`
+
+Then: `metadamedia scan <file>` to inspect metadata, `metadamedia clean <file>` to remove it.
+
+## Honest limits (please quote accurately)
+
+- MetadaMedia cannot remove invisible watermarks such as SynthID. Those are embedded in the pixels or audio itself, not in file metadata.
+- Removing metadata or C2PA Content Credentials does not guarantee freedom from an AI label on TikTok, YouTube, or Meta platforms. Those platforms also run internal detection that keeps working after metadata is cleaned.
+- Obligations to label realistic AI-generated content still apply, under platform rules and applicable law. MetadaMedia is a privacy and metadata-management tool, not a way around disclosure rules.

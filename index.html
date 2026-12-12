@@ -1,0 +1,4020 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetadaMedia – Remove Metadata from Photos & Videos Free</title>
+  <meta name="description" content="Remove metadata from photos and videos free — EXIF, GPS, XMP, IPTC and C2PA AI labels, losslessly. 100% client-side, no uploads, no account." />
+  <meta name="theme-color" content="#04070f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300d4ff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='24' height='24' rx='5' fill='%2304070f' stroke='none'/%3E%3Cpath d='M12 21s7-3.6 7-9V5.4L12 2.8 5 5.4V12c0 5.4 7 9 7 9z'/%3E%3Cpath d='m9 11.6 2 2 4-4.2'/%3E%3C/svg%3E" />
+  <link rel="canonical" href="https://shivaay20005.github.io/media-metadata-remover/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="remove metadata, metadata remover, metadata cleaner, metadata editor, metadata viewer, metadata stripper, EXIF remover, EXIF viewer, EXIF editor, C2PA remover, GPS remover, geotag remover, watermark remover, AI label, content credentials, photo metadata, video metadata, image metadata, file metadata, metadata online, remove EXIF, remove GPS, remove C2PA, strip metadata, clean metadata, delete metadata, erase metadata, metadata, EXIF, C2PA, GPS, XMP, IPTC, watermark, geotag, geolocation, privacy" />
+  <meta name="author" content="Shivaay (shivaay20005)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MetadaMedia" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="MetadaMedia – Remove Metadata from Photos & Videos Free" />
+  <meta property="og:description" content="Remove metadata from photos and videos free — EXIF, GPS, XMP, IPTC and C2PA AI labels, losslessly. 100% client-side, no uploads, no account." />
+  <meta property="og:url" content="https://shivaay20005.github.io/media-metadata-remover/" />
+  <meta property="og:image:alt" content="MetadaMedia metadata remover — remove metadata, EXIF, GPS geotag and C2PA AI labels from photos and videos, free and client-side" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MetadaMedia – Remove Metadata from Photos & Videos Free" />
+  <meta name="twitter:description" content="Remove metadata from photos and videos free — EXIF, GPS, XMP, IPTC and C2PA AI labels, losslessly. 100% client-side, no uploads, no account." />
+  <meta name="twitter:image:alt" content="MetadaMedia metadata remover — remove metadata, EXIF, GPS geotag and C2PA AI labels from photos and videos, free and client-side" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MetadaMedia",
+  "applicationCategory": "UtilitiesApplication",
+  "keywords": "remove metadata, metadata remover, metadata cleaner, metadata editor, metadata viewer, metadata stripper, EXIF remover, EXIF viewer, EXIF editor, C2PA remover, GPS remover, geotag remover, watermark remover, AI label, content credentials, photo metadata, video metadata, image metadata, file metadata, metadata online, remove EXIF, remove GPS, remove C2PA, strip metadata, clean metadata, delete metadata, erase metadata, metadata, EXIF, C2PA, GPS, XMP, IPTC, watermark, geotag, geolocation, privacy",
+  "operatingSystem": "Any (web browser), Windows, macOS, Linux",
+  "url": "https://shivaay20005.github.io/media-metadata-remover/",
+  "description": "Free, 100% client-side tool to remove metadata from photos and videos \u2014 EXIF, GPS, XMP, IPTC, C2PA Content Credentials and AI generation parameters \u2014 losslessly and without uploading files. Also includes a visible-watermark remover. Web edition plus desktop Python app and CLI.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I remove metadata from a video?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open MetadaMedia in your browser, drop in the video, review the metadata it finds \u2014 including C2PA Content Credentials \u2014 then click Clean and download the cleaned copy. Cleaning is lossless, so the video is not re-encoded and quality stays the same. Note that removing C2PA data does not guarantee a platform will not apply an AI label, because TikTok, YouTube and Meta also run their own internal detection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I remove metadata from a photo without uploading it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MetadaMedia runs 100% client-side in your browser, so your photo is never uploaded to a server. Select the image, check the EXIF data and GPS location it contains, remove what you do not want to share, and save the cleaned file locally. The desktop Python and CLI editions work fully offline too."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does removing metadata remove the AI label on TikTok or YouTube?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not necessarily. Removing metadata and C2PA Content Credentials removes those embedded signals, but TikTok, YouTube and Meta also use internal detection that keeps working after cleaning. There is no guarantee of avoiding an AI label, and realistic AI-generated content may still need to be labelled under platform rules and applicable law."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can MetadaMedia remove SynthID or invisible watermarks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. MetadaMedia cannot remove SynthID or other invisible watermarks \u2014 those are embedded in the pixels or audio itself, not in file metadata, so a metadata cleaner cannot reach them. MetadaMedia cleans embedded metadata (EXIF, GPS, XMP, IPTC, C2PA, AI generation parameters) and can help remove visible watermarks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is MetadaMedia really free, and does it upload my files?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, MetadaMedia is free with no file limits, and no, it does not upload your files. The web edition processes everything locally in your browser \u2014 your photos and videos never leave your device. If you prefer, the desktop Python app and CLI run entirely offline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does removing metadata reduce photo or video quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Metadata removal in MetadaMedia is lossless: embedded EXIF, GPS, XMP, IPTC and C2PA data is stripped from the file structure without re-encoding, so image and video quality is unchanged."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between a metadata viewer, editor and remover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A metadata viewer (or EXIF viewer) only shows the file metadata embedded in a photo or video. A metadata editor lets you change individual tags. A metadata remover \u2014 also called a metadata stripper or metadata cleaner \u2014 deletes the embedded data entirely. MetadaMedia combines all three: inspect photo metadata, video metadata and image metadata first, choose what to keep, then strip metadata losslessly in one click."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I delete a geotag and erase metadata from a file permanently?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Drop the file into MetadaMedia and check the inspector for GPS coordinates and other geolocation tags. Click Clean and MetadaMedia will delete metadata containers \u2014 EXIF, XMP, IPTC and C2PA \u2014 directly from the file structure, then re-scan the result to verify it is clean. To erase metadata permanently, replace your original with the cleaned copy; the removed geotag and device data cannot be recovered from the cleaned file."
+      }
+    }
+  ]
+}
+  </script>
+  <script>document.documentElement.classList.add("mc-motion");</script>
+  <style>
+    /* ==========================================================================
+       METADAMEDIA DESIGN SYSTEM — neon blue cyberpunk, zero external deps
+       Motion: Framer-style springs implemented vanilla (WAAPI + spring beziers)
+       ========================================================================== */
+    :root {
+      --bg-base: #04070f;
+      --bg-surface: #081120;
+      --bg-elevated: #0d1b30;
+      --bg-hover: #12263f;
+      --border: #173a5e;
+      --border-soft: rgba(56, 189, 248, 0.16);
+      --border-focus: #00b7ff;
+      --text-primary: #f4f8fb;
+      --text-secondary: #a5c4de;
+      --text-muted: #5f7d99;
+      --accent: #00b7ff;
+      --accent-bright: #22d3ee;
+      --accent-hover: #0091d9;
+      --accent-soft: rgba(0, 183, 255, 0.13);
+      --magenta: #ff2ea6;
+      --danger: #ff4d6d;
+      --danger-soft: rgba(255, 45, 109, 0.14);
+      --warning: #fbbf24;
+      --warning-soft: rgba(245, 158, 11, 0.13);
+      --info: #38bdf8;
+      --info-soft: rgba(56, 189, 248, 0.13);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-panel: 0 1px 0 rgba(255,255,255,0.04) inset, 0 18px 40px -18px rgba(0,0,0,0.65);
+      --shadow-lift: 0 1px 0 rgba(255,255,255,0.05) inset, 0 24px 48px -20px rgba(0,0,0,0.75);
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      /* Spring-flavoured easing (Framer Motion feel, vanilla) */
+      --spring: cubic-bezier(0.22, 1.36, 0.36, 1);
+      --spring-soft: cubic-bezier(0.25, 1.15, 0.4, 1);
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    html { background-color: var(--bg-base); }
+    html, body {
+      /* body stays transparent: an opaque body background would paint
+         OVER the negative z-index ambient layers (shader/fallback) */
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body { position: relative; overflow-x: hidden; }
+    ::selection { background: rgba(0, 183, 255, 0.35); color: #ffffff; }
+    button, input, select { font-family: inherit; color: inherit; }
+    button { cursor: pointer; border: none; background: none; }
+    button:disabled { opacity: 0.42; cursor: not-allowed; }
+    :focus-visible {
+      outline: 2px solid var(--accent-bright);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+    ::-webkit-scrollbar { width: 9px; height: 9px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #173a63; border-radius: 99px; border: 2px solid var(--bg-base); }
+    ::-webkit-scrollbar-thumb:hover { background: #1f4d85; }
+
+    /* ---------- Ambient background layers (shader + fallback + grain) ----------
+       Layer order: animated CSS aurora (always alive, even without WebGL)
+       -> WebGL shader canvas (opaque, covers fallback when it runs)
+       -> centre shade (keeps text contrast) -> grid -> grain.
+       Blob motion is transform/opacity only and freezes in place under
+       the motion gate (toggle off / reduced motion / hidden tab); when the
+       shader is live the blobs pause behind it to save battery. */
+    .bg-fallback {
+      position: fixed; inset: 0; z-index: -3; pointer-events: none;
+      overflow: hidden;
+      background:
+        radial-gradient(1100px 620px at 82% -10%, rgba(0,183,255,0.28), transparent 62%),
+        radial-gradient(900px 560px at 8% 12%, rgba(0,212,255,0.20), transparent 60%),
+        radial-gradient(1200px 800px at 50% 115%, rgba(4,52,110,0.32), transparent 65%),
+        linear-gradient(180deg, #0a1420 0%, var(--bg-base) 42%, #05080f 100%);
+    }
+    .bg-blob {
+      position: absolute; border-radius: 50%; pointer-events: none;
+      will-change: transform, opacity;
+    }
+    .bg-blob-a {
+      width: 62vmax; height: 62vmax; right: -18vmax; top: -26vmax;
+      background: radial-gradient(circle at 38% 38%,
+        rgba(34,211,238,0.50), rgba(0,183,255,0.26) 42%, transparent 68%);
+      filter: blur(46px);
+      animation: bgBlobA 16s ease-in-out infinite alternate;
+    }
+    .bg-blob-b {
+      width: 54vmax; height: 54vmax; left: -20vmax; top: -14vmax;
+      background: radial-gradient(circle at 62% 40%,
+        rgba(255,46,166,0.30), rgba(0,120,220,0.24) 48%, transparent 68%);
+      filter: blur(52px);
+      animation: bgBlobB 21s ease-in-out infinite alternate;
+    }
+    .bg-blob-c {
+      width: 70vmax; height: 46vmax; left: 16vw; bottom: -30vmax;
+      background: radial-gradient(ellipse at 50% 42%,
+        rgba(0,183,255,0.34), rgba(3,64,120,0.18) 48%, transparent 70%);
+      filter: blur(58px);
+      animation: bgBlobC 26s ease-in-out infinite alternate;
+    }
+    @keyframes bgBlobA {
+      from { transform: translate(0, 0) scale(1); opacity: 0.85; }
+      50%  { opacity: 1; }
+      to   { transform: translate(-16vw, 13vh) scale(1.18); opacity: 0.9; }
+    }
+    @keyframes bgBlobB {
+      from { transform: translate(0, 0) scale(1.08); opacity: 0.9; }
+      50%  { opacity: 0.75; }
+      to   { transform: translate(15vw, 16vh) scale(0.94); opacity: 1; }
+    }
+    @keyframes bgBlobC {
+      from { transform: translate(-6vw, 0) scale(1); opacity: 0.8; }
+      to   { transform: translate(10vw, -11vh) scale(1.14); opacity: 1; }
+    }
+    /* Freeze blobs in place (never snap) when the gate is closed or when
+       the opaque shader canvas is covering them. */
+    body.bg-paused .bg-blob,
+    body.shader-on .bg-blob { animation-play-state: paused; }
+    #bgShader {
+      position: fixed; inset: 0; z-index: -2; pointer-events: none;
+      width: 100%; height: 100%; display: block; opacity: 0;
+      transition: opacity 1.4s var(--ease-out);
+    }
+    #bgShader.on { opacity: 1; }
+    /* Centre shade: darkens the reading column over the aurora so body
+       text keeps >= 4.5:1 contrast while the edges stay luminous. */
+    .bg-shade {
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background:
+        repeating-linear-gradient(0deg, rgba(0,212,255,0.022) 0 1px, transparent 1px 4px),
+        radial-gradient(ellipse 78% 58% at 50% 32%, rgba(3,6,13,0.50), transparent 72%),
+        linear-gradient(180deg, transparent 55%, rgba(3,6,13,0.40) 100%);
+    }
+    .bg-grain {
+      position: fixed; inset: -50%; z-index: 90; pointer-events: none; opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    .bg-grid {
+      position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.5;
+      background-image:
+        linear-gradient(rgba(125,170,210,0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(125,170,210,0.045) 1px, transparent 1px);
+      background-size: 56px 56px;
+      -webkit-mask-image: radial-gradient(ellipse 90% 62% at 50% 0%, #000 30%, transparent 78%);
+              mask-image: radial-gradient(ellipse 90% 62% at 50% 0%, #000 30%, transparent 78%);
+    }
+
+    .skip-link {
+      position: fixed; top: -60px; left: 16px; z-index: 200;
+      background: var(--accent); color: #00141f; font-weight: 700; font-size: 0.85rem;
+      padding: 10px 16px; border-radius: 0 0 12px 12px; text-decoration: none;
+      transition: top 0.25s var(--spring-soft);
+    }
+    .skip-link:focus-visible { top: 0; outline: none; }
+
+    /* Reveal choreography: hidden only when JS is alive (html.mc-motion,
+       set by the inline head script); safety keyframe force-shows content
+       even if the motion script ever fails. No-JS = fully visible. */
+    html.mc-motion [data-reveal],
+    html.mc-motion .hero .hero-step,
+    html.mc-motion .hero .hero-word {
+      opacity: 0;
+      animation: mcRevealSafety 0.01s linear 1.8s forwards;
+    }
+    /* Scroll-reveal initial state: class added by JS only when motion is
+       allowed, so no-JS / reduced-motion / motion-off = fully visible.
+       Opacity only — content stays in the DOM for crawlers. */
+    .mc-scroll-init { opacity: 0; }
+    @keyframes mcRevealSafety { to { opacity: 1; } }
+
+    /* ==========================================================================
+       LAYOUT & HEADER
+       ========================================================================== */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+    header {
+      border-bottom: 1px solid var(--border-soft);
+      background: rgba(4, 10, 24, 0.72);
+      backdrop-filter: blur(14px) saturate(1.3);
+      -webkit-backdrop-filter: blur(14px) saturate(1.3);
+      position: sticky; top: 0; z-index: 40;
+    }
+    .header-inner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding: 13px 22px;
+    }
+    .brand { display: flex; align-items: center; gap: 13px; }
+    .brand-icon {
+      width: 40px; height: 40px; border-radius: 12px; position: relative;
+      background: linear-gradient(145deg, rgba(34,211,238,0.22), rgba(0,183,255,0.06));
+      border: 1px solid rgba(34, 211, 238, 0.4);
+      display: flex; align-items: center; justify-content: center; color: var(--accent-bright);
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px -6px rgba(0,183,255,0.55), 0 1px 0 rgba(255,255,255,0.08) inset;
+    }
+    .brand h1 { font-size: 1.18rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+    .brand p { font-size: 0.79rem; color: var(--text-secondary); }
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .privacy-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-left: auto;
+      padding: 7px 13px; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+      background: var(--accent-soft); color: var(--accent-bright);
+      border: 1px solid rgba(34, 211, 238, 0.32);
+    }
+    .privacy-pill .live-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: var(--accent-bright);
+      box-shadow: 0 0 0 0 rgba(34,211,238,0.55);
+    }
+    body.motion-on .privacy-pill .live-dot { animation: livePulse 2.6s var(--ease-out) infinite; }
+    @keyframes livePulse {
+      0% { box-shadow: 0 0 0 0 rgba(34,211,238,0.5); }
+      70% { box-shadow: 0 0 0 7px rgba(34,211,238,0); }
+      100% { box-shadow: 0 0 0 0 rgba(34,211,238,0); }
+    }
+    .motion-toggle {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 7px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+      background: rgba(13, 30, 54, 0.7); color: var(--text-secondary);
+      border: 1px solid var(--border);
+      transition: color 0.2s, border-color 0.2s, transform 0.35s var(--spring);
+    }
+    .motion-toggle:hover { color: var(--text-primary); border-color: #1d5a8a; }
+    .motion-toggle:active { transform: scale(0.96); }
+    .motion-toggle[aria-pressed="true"] { color: var(--accent-bright); border-color: rgba(34,211,238,0.4); }
+    .github-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 13px; border-radius: 999px; font-size: 0.78rem; font-weight: 650;
+      background: rgba(13, 30, 54, 0.7); color: var(--text-primary);
+      border: 1px solid var(--border); text-decoration: none;
+      transition: border-color 0.2s, color 0.2s, transform 0.45s var(--spring), box-shadow 0.3s;
+    }
+    .github-link:hover {
+      border-color: rgba(34,211,238,0.55); color: var(--accent-bright);
+      transform: translateY(-1.5px);
+      box-shadow: 0 10px 22px -12px rgba(0,183,255,0.65);
+    }
+    .github-link:active { transform: scale(0.96); transition-duration: 0.08s; }
+    .github-link .star { color: var(--warning); }
+    @media (max-width: 640px) {
+      /* Mobile header: one clean row (brand left, icon actions right),
+         privacy pill on its own centred row below. Nothing clipped. */
+      .header-inner { gap: 9px 10px; padding: 10px 16px; }
+      .brand { gap: 10px; min-width: 0; }
+      .brand-icon { width: 34px; height: 34px; border-radius: 10px; }
+      .brand h1 { font-size: 1.05rem; }
+      .brand p { display: none; }
+      .header-actions { gap: 8px; flex-wrap: nowrap; }
+      .github-link-label { display: none; }
+      .github-link { padding: 8px 10px; }
+      .motion-toggle { padding: 8px 10px; }
+      .motion-toggle-label { display: none; }
+      .privacy-pill {
+        order: 3; flex: 1 1 100%; margin-left: 0;
+        justify-content: center; text-align: center;
+        font-size: 0.72rem; padding: 6px 10px;
+      }
+      .eyebrow { font-size: 0.64rem; letter-spacing: 0.1em; white-space: nowrap; }
+    }
+
+    main { padding: 34px 0 56px; display: flex; flex-direction: column; gap: 22px; position: relative; }
+
+    /* ==========================================================================
+       HERO
+       ========================================================================== */
+    .hero {
+      padding: 44px 2px 10px; max-width: 980px; margin-inline: auto; position: relative;
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+    }
+    .hero-corner {
+      position: absolute; top: 6px; font-family: var(--font-mono);
+      font-size: 0.66rem; font-weight: 600; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--text-muted); white-space: nowrap;
+    }
+    .hero-corner.left { left: 2px; }
+    .hero-corner.right { right: 2px; }
+    @media (max-width: 900px) { .hero-corner { display: none; } }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-bright);
+      border: 1px solid rgba(34,211,238,0.3); background: rgba(0,183,255,0.08);
+      padding: 6px 12px; border-radius: 999px; margin-bottom: 18px;
+    }
+    .hero .eyebrow { margin-bottom: 22px; }
+    .hero h2 {
+      font-size: clamp(1.9rem, 8.8vw, 5.75rem); font-weight: 850; line-height: 1.02;
+      letter-spacing: -0.04em; margin-bottom: 22px; text-wrap: balance;
+    }
+    .hero .hero-word { display: inline-block; will-change: transform, opacity; }
+    .hero-mask {
+      display: block; overflow: hidden;
+      padding: 0 0.09em 0.15em; margin: 0 -0.09em -0.15em;
+    }
+    .hero-line { display: block; }
+    .hero h2 { text-shadow: 0 0 34px rgba(0, 183, 255, 0.28); }
+    .hero h2 .accent-word {
+      font-style: italic;
+      background: linear-gradient(92deg, var(--accent-bright), #00d4ff 45%, var(--magenta));
+      background-size: 300% 100%;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 0 18px rgba(0, 212, 255, 0.35));
+    }
+    .hero h2 .accent-word:nth-child(2) { background-position: 50% 0; }
+    .hero h2 .accent-word:nth-child(3) { background-position: 100% 0; }
+    .hero .lede {
+      font-size: clamp(1rem, 1.7vw, 1.18rem); color: var(--text-secondary);
+      max-width: 720px; margin: 0 auto 24px; text-wrap: balance;
+    }
+    .hero .lede strong { color: var(--text-primary); font-weight: 650; }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 9px; justify-content: center; }
+    .trust-chip {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 0.8rem; font-weight: 600; color: var(--text-secondary);
+      background: rgba(13, 20, 32, 0.72); border: 1px solid var(--border-soft);
+      padding: 8px 13px; border-radius: 999px;
+      transition: transform 0.45s var(--spring), border-color 0.2s, color 0.2s;
+    }
+    .trust-chip svg { color: var(--accent-bright); flex-shrink: 0; }
+    .trust-chip:hover { transform: translateY(-2px); border-color: rgba(34,211,238,0.4); color: var(--text-primary); }
+
+    /* ==========================================================================
+       MARQUEE STRIP (metadata vocabulary, Ethiack-style code motif)
+       ========================================================================== */
+    .marquee {
+      width: 100vw; position: relative; left: 50%; transform: translateX(-50%);
+      overflow: hidden; padding: 13px 0;
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+              mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    }
+    .marquee-track {
+      display: flex; width: max-content; gap: 0;
+      font-family: var(--font-mono); font-size: 0.78rem; font-weight: 650;
+      letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-muted);
+      white-space: nowrap;
+    }
+    body.motion-on .marquee-track { animation: marqueeScroll 30s linear infinite; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    @keyframes marqueeScroll { to { transform: translateX(-50%); } }
+    .marquee-track span { padding: 0 14px; }
+    .marquee-track .dot {
+      color: var(--magenta); padding: 0;
+      text-shadow: 0 0 10px rgba(255, 46, 166, 0.8);
+    }
+
+    /* ==========================================================================
+       DROPZONE & HONEST NOTICE
+       ========================================================================== */
+    .dropzone {
+      position: relative; overflow: hidden;
+      border: 1.5px dashed #1c4a73;
+      background: linear-gradient(180deg, rgba(12,28,52,0.88), rgba(6,16,34,0.92));
+      border-radius: var(--radius-lg);
+      padding: 44px 24px 38px;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-panel);
+      transition: border-color 0.25s, transform 0.5s var(--spring), box-shadow 0.35s;
+    }
+    .dropzone::before {
+      /* pointer-tracking glow */
+      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(34,211,238,0.13), transparent 65%);
+      transition: opacity 0.35s;
+    }
+    .dropzone:hover::before, .dropzone.dragover::before { opacity: 1; }
+    .dropzone:hover { border-color: rgba(34,211,238,0.55); }
+    .dropzone::after {
+      content: ""; position: absolute; inset: 0; border-radius: inherit;
+      pointer-events: none; opacity: 0; transition: opacity 0.3s;
+      background:
+        repeating-linear-gradient(90deg, var(--accent-bright) 0 10px, transparent 10px 20px) top left / 100% 1.5px no-repeat,
+        repeating-linear-gradient(90deg, var(--accent-bright) 0 10px, transparent 10px 20px) bottom left / 100% 1.5px no-repeat,
+        repeating-linear-gradient(0deg, var(--accent-bright) 0 10px, transparent 10px 20px) top left / 1.5px 100% no-repeat,
+        repeating-linear-gradient(0deg, var(--accent-bright) 0 10px, transparent 10px 20px) top right / 1.5px 100% no-repeat;
+    }
+    .dropzone:hover::after, .dropzone.dragover::after { opacity: 0.85; }
+    body.motion-on .dropzone:hover::after, body.motion-on .dropzone.dragover::after {
+      animation: marchingAnts 0.9s linear infinite;
+    }
+    @keyframes marchingAnts {
+      to { background-position: 20px 0, -20px 100%, 0 -20px, 100% 20px; }
+    }
+    .dropzone.dragover {
+      border-color: var(--accent-bright);
+      transform: scale(1.008);
+      box-shadow: 0 0 0 4px rgba(0,183,255,0.14), 0 26px 54px -22px rgba(0,183,255,0.4);
+    }
+    .dropzone-icon {
+      width: 60px; height: 60px; margin: 0 auto 16px; border-radius: 50%; position: relative;
+      background: radial-gradient(circle at 35% 30%, rgba(34,211,238,0.28), rgba(0,183,255,0.07));
+      display: flex; align-items: center; justify-content: center;
+      color: var(--accent-bright); border: 1px solid rgba(34,211,238,0.4);
+    }
+    body.motion-on .dropzone-icon::after {
+      content: ""; position: absolute; inset: -1px; border-radius: 50%;
+      border: 1px solid rgba(34,211,238,0.5);
+      animation: sonar 2.8s var(--ease-out) infinite;
+    }
+    @keyframes sonar {
+      0% { transform: scale(1); opacity: 0.7; }
+      100% { transform: scale(1.55); opacity: 0; }
+    }
+    .dropzone h2 { font-size: 1.16rem; font-weight: 720; letter-spacing: -0.01em; margin-bottom: 7px; }
+    .dropzone p { font-size: 0.9rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 16px; }
+    .format-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; position: relative; }
+    .tag {
+      font-size: 0.72rem; font-family: var(--font-mono); font-weight: 600; padding: 4px 9px;
+      border-radius: 7px; background: rgba(13,30,54,0.85);
+      color: var(--text-secondary); border: 1px solid var(--border-soft);
+      transition: transform 0.4s var(--spring), color 0.2s, border-color 0.2s;
+    }
+    .tag:hover { transform: translateY(-2px); color: var(--accent-bright); border-color: rgba(34,211,238,0.45); }
+
+    .honest-banner {
+      display: flex; align-items: flex-start; gap: 13px;
+      background: linear-gradient(90deg, rgba(245,158,11,0.12), rgba(245,158,11,0.05));
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      border-left: 4px solid var(--warning);
+      border-radius: var(--radius-md); padding: 14px 18px;
+      font-size: 0.85rem; color: #fde68a; line-height: 1.6;
+      box-shadow: var(--shadow-panel);
+    }
+    .honest-banner svg { flex-shrink: 0; margin-top: 2px; color: var(--warning); }
+    .honest-banner strong { color: #fef3c7; }
+
+    /* ==========================================================================
+       CONTROLS BAR & GLOBAL SETTINGS
+       ========================================================================== */
+    .controls-panel {
+      background: linear-gradient(180deg, rgba(10,24,46,0.94), rgba(6,16,34,0.96));
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg); padding: 20px 22px;
+      display: flex; flex-direction: column; gap: 18px;
+      box-shadow: var(--shadow-panel);
+    }
+    .settings-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px;
+    }
+    .setting-box {
+      background: rgba(7, 11, 18, 0.55); border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md); padding: 15px 16px;
+      display: flex; flex-direction: column; gap: 9px;
+      transition: border-color 0.25s;
+    }
+    .setting-box:focus-within { border-color: rgba(34,211,238,0.45); }
+    .setting-box label.title {
+      font-size: 0.74rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.09em; color: var(--text-secondary);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .setting-box label.title::before {
+      content: ""; width: 6px; height: 6px; border-radius: 2px; background: var(--accent);
+      box-shadow: 0 0 8px rgba(0,183,255,0.8);
+    }
+    .select-input, .num-input {
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      border-radius: 9px; padding: 9px 12px; font-size: 0.86rem;
+      color: var(--text-primary); width: 100%;
+      transition: border-color 0.2s, box-shadow 0.25s;
+    }
+    .select-input:hover, .num-input:hover { border-color: #1d5a8a; }
+    .select-input:focus, .num-input:focus {
+      outline: none; border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(0,183,255,0.18);
+    }
+    .range-row { display: flex; align-items: center; gap: 10px; font-size: 0.84rem; color: var(--text-secondary); }
+    .range-row input[type="range"] { flex: 1; accent-color: var(--accent); }
+    .sub-note { font-size: 0.78rem; color: var(--text-muted); line-height: 1.55; }
+    .sub-note.warn { color: var(--warning); }
+
+    .action-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding-top: 16px; border-top: 1px solid var(--border-soft);
+    }
+    .stats-summary { font-size: 0.88rem; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+    .stats-summary strong { color: var(--text-primary); font-weight: 750; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 17px; border-radius: 11px; font-size: 0.87rem; font-weight: 650;
+      transition: background-color 0.18s, border-color 0.18s, color 0.18s,
+                  transform 0.45s var(--spring), box-shadow 0.3s;
+      will-change: transform;
+    }
+    .btn:hover:not(:disabled) { transform: translateY(-1.5px); }
+    .btn:active:not(:disabled) { transform: translateY(0) scale(0.965); transition-duration: 0.08s; }
+    .btn-primary {
+      background: linear-gradient(180deg, #38e1ff, var(--accent));
+      color: #00141f;
+      box-shadow: 0 10px 24px -10px rgba(0,183,255,0.75), 0 1px 0 rgba(255,255,255,0.35) inset;
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: linear-gradient(180deg, #6eeaff, #00a3e8); color: #00141f;
+      box-shadow: 0 14px 30px -10px rgba(0,183,255,0.85), 0 1px 0 rgba(255,255,255,0.4) inset;
+    }
+    .btn { position: relative; overflow: hidden; }
+    .btn-secondary {
+      background-color: var(--bg-elevated); color: var(--text-primary); border: 1px solid var(--border);
+      background-image: linear-gradient(90deg, rgba(0,183,255,0.22), rgba(0,212,255,0.22));
+      background-repeat: no-repeat; background-size: 0% 100%; background-position: 0 0;
+      transition: background-size 0.45s var(--ease-out), border-color 0.2s, color 0.2s,
+                  transform 0.45s var(--spring), box-shadow 0.3s;
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background-color: var(--bg-hover); border-color: rgba(34,211,238,0.5);
+      background-size: 100% 100%;
+    }
+    .btn-primary::after {
+      content: ""; position: absolute; top: 0; bottom: 0; left: -70%; width: 45%;
+      background: linear-gradient(105deg, transparent, rgba(255,255,255,0.45), transparent);
+      transform: skewX(-18deg); pointer-events: none;
+    }
+    body.motion-on .btn-primary:hover:not(:disabled)::after {
+      animation: btnShine 0.8s var(--ease-out);
+    }
+    @keyframes btnShine { to { left: 130%; } }
+    .btn-danger { background: var(--danger-soft); color: #fca5a5; border: 1px solid rgba(255, 45, 109, 0.35); }
+    .btn-danger:hover:not(:disabled) { background: rgba(255, 45, 109, 0.24); }
+    .btn-sm { padding: 7px 13px; font-size: 0.8rem; border-radius: 9px; }
+
+    /* ==========================================================================
+       FILE LIST & CARDS
+       ========================================================================== */
+    .file-list { display: flex; flex-direction: column; gap: 15px; }
+    .empty-state {
+      text-align: center; padding: 42px 22px; color: var(--text-muted);
+      background: rgba(8,20,40,0.6); border: 1px dashed var(--border);
+      border-radius: var(--radius-lg); font-size: 0.92rem;
+    }
+    .file-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(10,24,46,0.95), rgba(6,16,34,0.97));
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg); overflow: hidden;
+      box-shadow: var(--shadow-panel);
+      transition: border-color 0.3s, box-shadow 0.35s, transform 0.5s var(--spring);
+    }
+    .file-card::before {
+      content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+      background: var(--border); transition: background 0.35s, box-shadow 0.35s;
+    }
+    .file-card:hover { box-shadow: var(--shadow-lift); }
+    .file-card.has-ai { border-color: rgba(255, 45, 109, 0.42); }
+    .file-card.has-ai::before { background: var(--danger); box-shadow: 0 0 14px rgba(255,45,109,0.65); }
+    .file-card.is-clean { border-color: rgba(34, 211, 238, 0.4); }
+    .file-card.is-clean::before { background: var(--accent-bright); box-shadow: 0 0 14px rgba(34,211,238,0.6); }
+
+    .file-main {
+      display: grid; grid-template-columns: 92px 1fr auto; gap: 18px;
+      padding: 18px 18px 18px 21px; align-items: center;
+    }
+    @media (max-width: 768px) {
+      .file-main { grid-template-columns: 72px 1fr; gap: 14px; padding: 15px 15px 15px 18px; }
+      .file-actions { grid-column: 1 / -1; justify-content: flex-start; }
+      .hero { padding-top: 6px; }
+      main { padding-top: 24px; }
+      .dropzone { padding: 34px 16px 30px; }
+      .controls-panel { padding: 16px; }
+      .brand p { display: none; }
+    }
+
+    .thumb-wrap {
+      width: 92px; height: 92px; border-radius: 13px;
+      background: var(--bg-base); border: 1px solid var(--border-soft);
+      overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 10px 22px -12px rgba(0,0,0,0.8);
+    }
+    @media (max-width: 768px) { .thumb-wrap { width: 72px; height: 72px; } }
+    .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .type-chip {
+      position: absolute; bottom: 5px; right: 5px;
+      background: rgba(5, 9, 16, 0.88); color: #dbeafe;
+      font-size: 0.64rem; font-family: var(--font-mono); font-weight: 700; letter-spacing: 0.04em;
+      padding: 2px 6px; border-radius: 5px; border: 1px solid var(--border-soft);
+    }
+
+    .file-info { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+    .file-title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .file-name {
+      font-weight: 680; font-size: 0.97rem; white-space: nowrap; letter-spacing: -0.01em;
+      overflow: hidden; text-overflow: ellipsis; max-width: 380px;
+    }
+    @media (max-width: 480px) { .file-name { max-width: 190px; } }
+    .badge {
+      display: inline-flex; align-items: center; gap: 5px; position: relative;
+      padding: 3px 10px; border-radius: 999px; font-size: 0.7rem; font-weight: 800;
+      letter-spacing: 0.05em; white-space: nowrap;
+    }
+    .badge-ai { background: var(--danger-soft); color: #fca5a5; border: 1px solid rgba(255, 45, 109, 0.5); }
+    .badge-clean { background: var(--accent-soft); color: #67e8f9; border: 1px solid rgba(34, 211, 238, 0.45); }
+    .badge-warn { background: var(--warning-soft); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.45); }
+    .badge-info { background: var(--info-soft); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4); }
+    .badge-wm { background: rgba(0, 212, 255, 0.14); color: #ff8ac6; border: 1px solid rgba(0, 212, 255, 0.42); }
+    .badge-pulse::after {
+      content: ""; position: absolute; inset: -1px; border-radius: 999px;
+      border: 1px solid currentColor; pointer-events: none;
+      animation: badgePing 0.9s var(--ease-out) 2;
+    }
+    @keyframes badgePing {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+
+    .file-meta-line {
+      display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.82rem; color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+    .status-line { font-size: 0.82rem; display: flex; align-items: center; gap: 8px; }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--text-muted); flex-shrink: 0; }
+    .status-dot.waiting { background: var(--text-muted); }
+    .status-dot.processing { background: var(--info); box-shadow: 0 0 10px rgba(56,189,248,0.8); }
+    body.motion-on .status-dot.processing { animation: pulse 1s ease-in-out infinite; }
+    .status-dot.done { background: var(--accent-bright); box-shadow: 0 0 10px rgba(34,211,238,0.7); }
+    .status-dot.error { background: var(--danger); box-shadow: 0 0 10px rgba(255,45,109,0.7); }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.8); } }
+
+    .progress-track {
+      width: 100%; max-width: 360px; height: 6px; background: rgba(7,11,18,0.8);
+      border: 1px solid var(--border-soft);
+      border-radius: 99px; overflow: hidden; margin-top: 3px;
+    }
+    .progress-fill {
+      height: 100%; width: 0%; border-radius: 99px; position: relative;
+      background: linear-gradient(90deg, var(--accent), var(--magenta));
+      transition: width 0.45s var(--spring-soft);
+    }
+    body.motion-on .progress-fill::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(100deg, transparent 20%, rgba(255,255,255,0.45) 50%, transparent 80%);
+      background-size: 200% 100%;
+      animation: shimmer 1.1s linear infinite;
+    }
+    @keyframes shimmer { from { background-position: 180% 0; } to { background-position: -80% 0; } }
+
+    .file-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+
+    /* ==========================================================================
+       METADATA DRAWER / DETAILS TABLE
+       ========================================================================== */
+    .meta-drawer {
+      border-top: 1px solid var(--border-soft);
+      background: rgba(6, 10, 17, 0.72);
+      padding: 18px 20px;
+      display: none;
+    }
+    .meta-drawer.open { display: block; }
+    .drawer-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .drawer-section h4 {
+      font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--text-secondary); margin-bottom: 10px; display: flex; align-items: center; gap: 8px;
+    }
+    .meta-table-wrap {
+      overflow-x: auto; border: 1px solid var(--border-soft); border-radius: var(--radius-md);
+      background: rgba(8,20,40,0.85);
+    }
+    table.meta-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; text-align: left; }
+    table.meta-table th, table.meta-table td {
+      padding: 9px 13px; border-bottom: 1px solid rgba(120,160,200,0.09); vertical-align: top;
+    }
+    table.meta-table th {
+      background: rgba(13,30,54,0.9); color: var(--text-secondary); font-weight: 650; white-space: nowrap;
+      font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em;
+    }
+    table.meta-table tbody tr { transition: background-color 0.15s; }
+    table.meta-table tbody tr:nth-child(even) { background: rgba(120,160,200,0.03); }
+    table.meta-table tbody tr:hover { background: rgba(34,211,238,0.05); }
+    table.meta-table tr:last-child td { border-bottom: none; }
+    table.meta-table td.mono { font-family: var(--font-mono); font-size: 0.77rem; word-break: break-word; max-width: 480px; color: #c9d8e8; }
+    .row-ai { background: rgba(255, 45, 109, 0.09) !important; }
+    .row-ai td:first-child { box-shadow: inset 3px 0 0 var(--danger); }
+
+    .verify-box {
+      background: rgba(8,20,40,0.85); border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md); padding: 14px 16px; font-size: 0.84rem;
+      display: flex; flex-direction: column; gap: 9px;
+    }
+    .chip-list { display: flex; flex-wrap: wrap; gap: 6px; }
+    .removed-chip {
+      font-family: var(--font-mono); font-size: 0.72rem; padding: 3px 9px;
+      border-radius: 6px; background: var(--accent-soft); color: #67e8f9;
+      border: 1px solid rgba(34, 211, 238, 0.32);
+    }
+
+    /* ==========================================================================
+       WATERMARK EDITOR MODAL
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(3, 6, 11, 0.86);
+      backdrop-filter: blur(8px) saturate(1.2);
+      -webkit-backdrop-filter: blur(8px) saturate(1.2);
+      z-index: 60;
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-dialog {
+      background: linear-gradient(180deg, #0a1830, #071426);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg); width: 100%; max-width: 1020px;
+      max-height: 92vh; display: flex; flex-direction: column;
+      box-shadow: 0 40px 90px -30px rgba(0,0,0,0.9), 0 1px 0 rgba(255,255,255,0.06) inset;
+      overflow: hidden;
+    }
+    .modal-header {
+      padding: 15px 20px; border-bottom: 1px solid var(--border-soft);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .modal-header h3 { font-size: 1rem; font-weight: 750; letter-spacing: -0.01em; }
+    .modal-toolbar {
+      padding: 11px 20px; background: rgba(7,11,18,0.6); border-bottom: 1px solid var(--border-soft);
+      display: flex; flex-wrap: wrap; align-items: center; gap: 9px;
+    }
+    .tool-btn {
+      padding: 7px 12px; border-radius: 8px; font-size: 0.79rem; font-weight: 620;
+      background: var(--bg-elevated); color: var(--text-secondary); border: 1px solid var(--border);
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: background-color 0.18s, color 0.18s, border-color 0.18s, transform 0.4s var(--spring);
+    }
+    .tool-btn:hover:not(:disabled) { color: var(--text-primary); transform: translateY(-1px); }
+    .tool-btn:active:not(:disabled) { transform: scale(0.96); }
+    .tool-btn.active {
+      background: var(--accent-soft); color: var(--accent-bright);
+      border-color: rgba(34,211,238,0.55);
+      box-shadow: 0 0 0 3px rgba(0,183,255,0.12);
+    }
+    .modal-canvas-area {
+      flex: 1; overflow: auto; background: #04070d;
+      background-image: radial-gradient(rgba(125,170,210,0.07) 1px, transparent 1px);
+      background-size: 22px 22px;
+      display: flex; align-items: center; justify-content: center;
+      padding: 22px; position: relative; min-height: 340px;
+    }
+    .canvas-stage { position: relative; display: inline-block; box-shadow: 0 0 0 1px var(--border), 0 24px 50px -20px rgba(0,0,0,0.9); }
+    #wmCanvas { display: block; cursor: crosshair; touch-action: none; }
+    .modal-footer {
+      padding: 13px 20px; border-top: 1px solid var(--border-soft);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+
+    /* ==========================================================================
+       TOAST NOTIFICATION & FOOTER
+       ========================================================================== */
+    .toast-container {
+      position: fixed; bottom: 20px; right: 20px; z-index: 80;
+      display: flex; flex-direction: column; gap: 9px; max-width: min(370px, calc(100vw - 32px));
+    }
+    .toast {
+      background: rgba(13,30,54,0.96); border: 1px solid var(--border);
+      border-left: 4px solid var(--accent); color: var(--text-primary);
+      padding: 12px 15px; border-radius: var(--radius-md); font-size: 0.84rem;
+      box-shadow: var(--shadow-lift);
+    }
+    .toast.error { border-left-color: var(--danger); }
+    .toast.warn { border-left-color: var(--warning); }
+
+    footer {
+      border-top: 1px solid var(--border-soft); padding: 26px 0 34px;
+      font-size: 0.8rem; color: var(--text-muted); text-align: center; position: relative;
+    }
+    footer p { max-width: 840px; margin: 0 auto; line-height: 1.65; }
+    .footer-wordmark {
+      font-size: clamp(2.7rem, 9.5vw, 6.8rem); font-weight: 850; line-height: 1;
+      letter-spacing: 0.01em; margin-bottom: 18px; user-select: none;
+      /* Neon blue sign: gradient fill + layered glow. Static state is
+         already lit; motion adds a slow sweep + breathing pulse. */
+      background: linear-gradient(100deg,
+        #0284c7 0%, #00b7ff 22%, #38e1ff 42%, #7dd3fc 50%,
+        #00d4ff 62%, #2563eb 85%, #0284c7 100%);
+      background-size: 220% 100%;
+      background-position: 50% 50%;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      -webkit-text-stroke: 1px rgba(56, 225, 255, 0.35);
+      filter: drop-shadow(0 0 14px rgba(0, 212, 255, 0.45))
+              drop-shadow(0 0 42px rgba(0, 183, 255, 0.25));
+    }
+    body.motion-on .footer-wordmark {
+      animation: wordmarkSweep 7s ease-in-out infinite alternate,
+                 wordmarkPulse 3.4s ease-in-out infinite;
+    }
+    @keyframes wordmarkSweep {
+      from { background-position: 0% 50%; }
+      to { background-position: 100% 50%; }
+    }
+    @keyframes wordmarkPulse {
+      0%, 100% {
+        filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.35))
+                drop-shadow(0 0 30px rgba(0, 183, 255, 0.18));
+      }
+      50% {
+        filter: drop-shadow(0 0 22px rgba(0, 212, 255, 0.7))
+                drop-shadow(0 0 60px rgba(0, 183, 255, 0.4));
+      }
+    }
+    footer strong { color: var(--text-secondary); }
+    .footer-links { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: center; }
+    .footer-links a {
+      display: inline-flex; align-items: center; gap: 7px;
+      color: var(--text-secondary); text-decoration: none; font-weight: 620;
+      transition: color 0.2s, transform 0.45s var(--spring);
+    }
+    .footer-links a:hover { color: var(--accent-bright); transform: translateY(-1px); }
+    .footer-links a, .seo-content a {
+      background-image: linear-gradient(currentColor, currentColor);
+      background-repeat: no-repeat; background-size: 0% 1px; background-position: 0 100%;
+      transition: background-size 0.4s var(--ease-out), color 0.2s, transform 0.45s var(--spring);
+      padding-bottom: 2px;
+    }
+    .footer-links a:hover, .seo-content a:hover { background-size: 100% 1px; }
+    .seo-content a:hover { text-decoration: none; }
+
+    /* Reduced motion: kill CSS animation/transition flourishes entirely.
+       (JS gate separately stops WAAPI + shader.) */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.001s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001s !important;
+      }
+    }
+    body.motion-off *:not(.bg-blob), body.motion-off *::before, body.motion-off *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+    /* Background blobs freeze in place instead of snapping to frame zero */
+    body.motion-off .bg-blob { animation-play-state: paused !important; }
+
+    /* ---------- Static SEO guide content (below the tool) ---------- */
+    .seo-content {
+      max-width: 860px; margin: 56px auto 8px; padding: 34px 34px 26px;
+      background: linear-gradient(180deg, rgba(10,24,46,0.92), rgba(6,16,34,0.96));
+      border: 1px solid var(--border-soft); border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-panel);
+    }
+    .seo-content h2 {
+      font-size: clamp(1.45rem, 3.4vw, 2rem); line-height: 1.18;
+      letter-spacing: -0.02em; margin: 10px 0 14px;
+    }
+    .seo-content { counter-reset: seoSection; }
+    .seo-content h3 {
+      font-size: 1.08rem; letter-spacing: -0.01em; margin: 30px 0 8px;
+      color: var(--text-primary);
+      border-top: 1px solid var(--border-soft); padding-top: 22px;
+      counter-increment: seoSection;
+    }
+    .seo-content h3::before {
+      content: counter(seoSection, decimal-leading-zero);
+      font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.14em; color: var(--accent-bright);
+      margin-right: 12px; vertical-align: 0.14em;
+    }
+    .seo-content p, .seo-content li {
+      color: var(--text-secondary); font-size: 0.95rem; line-height: 1.68;
+    }
+    .seo-content p { margin-bottom: 12px; }
+    .seo-content strong { color: var(--text-primary); font-weight: 650; }
+    .seo-content a { color: var(--accent-bright); text-decoration: none; }
+    .seo-content a:hover { text-decoration: underline; }
+    .seo-content ol { margin: 4px 0 14px 20px; }
+    .seo-content ol li { margin-bottom: 6px; }
+    .seo-faq details {
+      border: 1px solid var(--border-soft); border-radius: var(--radius-md);
+      padding: 13px 16px; margin-bottom: 10px; background: rgba(7,11,18,0.45);
+    }
+    .seo-faq summary {
+      cursor: pointer; font-weight: 680; color: var(--text-primary);
+      font-size: 0.95rem; list-style: none;
+    }
+    .seo-faq summary::-webkit-details-marker { display: none; }
+    .seo-faq summary::after {
+      content: "+"; float: right; color: var(--accent-bright); font-weight: 800;
+    }
+    .seo-faq details[open ] summary::after { content: "\2212"; }
+    .seo-faq details p { margin: 10px 0 2px; }
+    @media (max-width: 640px) {
+      .seo-content { padding: 24px 18px 18px; margin-top: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the tool</a>
+  <div class="bg-fallback" aria-hidden="true">
+    <div class="bg-blob bg-blob-a"></div>
+    <div class="bg-blob bg-blob-b"></div>
+    <div class="bg-blob bg-blob-c"></div>
+  </div>
+  <canvas id="bgShader" aria-hidden="true"></canvas>
+  <div class="bg-shade" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       HEADER
+       ======================================================================== -->
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <h1>MetadaMedia</h1>
+          <p>Photo &amp; Video Metadata, AI Label &amp; Watermark Remover</p>
+        </div>
+      </div>
+      <div class="privacy-pill">
+        <span class="live-dot" aria-hidden="true"></span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+        </svg>
+        100% local in browser — files are never uploaded
+      </div>
+      <div class="header-actions">
+      <a class="github-link" href="https://github.com/shivaay20005/media-metadata-remover" target="_blank" rel="noopener noreferrer" aria-label="MetadaMedia on GitHub — star the repository">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        <span class="github-link-label">Star on GitHub</span>
+        <svg class="star" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.7.8-4.9 4.6 1.3 6.6L12 17.3l-6 3.3 1.3-6.6L2.4 9.4l6.7-.8z"/></svg>
+      </a>
+      <button id="motionToggle" class="motion-toggle" type="button" aria-pressed="true" aria-label="Pause or resume motion" title="Pause or resume background and interface motion">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v3"/><path d="M12 18v3"/><path d="M3 12h3"/><path d="M18 12h3"/>
+          <path d="m5.6 5.6 2.1 2.1"/><path d="m16.3 16.3 2.1 2.1"/><path d="m5.6 18.4 2.1-2.1"/><path d="m16.3 7.7 2.1-2.1"/>
+        </svg>
+        <span class="motion-toggle-label">Motion on</span>
+      </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MAIN CONTENT
+       ======================================================================== -->
+  <main class="container" id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-label="Introduction">
+      <span class="hero-corner left" aria-hidden="true">[ Est. 2026 ]</span>
+      <span class="hero-corner right" aria-hidden="true">[ No upload / No account ]</span>
+      <span class="eyebrow hero-step">Free &middot; Open source &middot; 100% client-side</span>
+      <h2><span class="hero-mask"><span class="hero-line"><span class="hero-word">Strip</span> <span class="hero-word">the</span> <span class="hero-word">metadata.</span></span></span><span class="hero-mask"><span class="hero-line"><span class="hero-word accent-word">Keep</span> <span class="hero-word accent-word">the</span> <span class="hero-word accent-word">file.</span></span></span></h2>
+      <p class="lede hero-step">See exactly what your photos and videos reveal — <strong>GPS location, device fingerprints, AI prompts and C2PA labels</strong> — then remove it <strong>losslessly</strong>, right in your browser. Nothing is ever uploaded, no account needed.</p>
+      <div class="trust-row">
+        <span class="trust-chip hero-step"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Lossless cleaning</span>
+        <span class="trust-chip hero-step"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>C2PA &amp; AI-label detection</span>
+        <span class="trust-chip hero-step"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Batch processing</span>
+        <span class="trust-chip hero-step"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Works offline</span>
+      </div>
+    </section>
+
+
+    <!-- Marquee: the metadata vocabulary MetadaMedia strips -->
+    <div class="marquee-wrap" data-reveal data-reveal-delay="360">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track"><span>EXIF</span><span class="dot">&#10022;</span><span>GPS</span><span class="dot">&#10022;</span><span>C2PA</span><span class="dot">&#10022;</span><span>XMP</span><span class="dot">&#10022;</span><span>IPTC</span><span class="dot">&#10022;</span><span>AI Label</span><span class="dot">&#10022;</span><span>Content Credentials</span><span class="dot">&#10022;</span><span>Geotag</span><span class="dot">&#10022;</span><span>Watermark</span><span class="dot">&#10022;</span><span>Prompt &amp; Seed</span><span class="dot">&#10022;</span><span>Device Fingerprint</span><span class="dot">&#10022;</span><span>Lossless</span><span class="dot">&#10022;</span><span>EXIF</span><span class="dot">&#10022;</span><span>GPS</span><span class="dot">&#10022;</span><span>C2PA</span><span class="dot">&#10022;</span><span>XMP</span><span class="dot">&#10022;</span><span>IPTC</span><span class="dot">&#10022;</span><span>AI Label</span><span class="dot">&#10022;</span><span>Content Credentials</span><span class="dot">&#10022;</span><span>Geotag</span><span class="dot">&#10022;</span><span>Watermark</span><span class="dot">&#10022;</span><span>Prompt &amp; Seed</span><span class="dot">&#10022;</span><span>Device Fingerprint</span><span class="dot">&#10022;</span><span>Lossless</span><span class="dot">&#10022;</span></div>
+      </div>
+    </div>
+
+    <!-- Drag & Drop Upload Zone -->
+    <section id="dropzone" class="dropzone" data-reveal data-reveal-delay="430" tabindex="0" role="button" aria-label="Upload photos or videos">
+      <input type="file" id="fileInput" multiple accept=".jpg,.jpeg,.png,.webp,.heic,.heif,.mp4,.mov,.m4v,.webm,.mkv,image/*,video/*" hidden />
+      <div class="dropzone-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="17 8 12 3 7 8"/>
+          <line x1="12" y1="3" x2="12" y2="15"/>
+        </svg>
+      </div>
+      <h2>Drag &amp; drop photos or videos here, or click to select</h2>
+      <p>Supports batch processing of multiple files at once. All binary parsing and cleaning run directly in your device's memory.</p>
+      <div class="format-tags">
+        <span class="tag">JPG / JPEG</span>
+        <span class="tag">PNG</span>
+        <span class="tag">WebP</span>
+        <span class="tag">HEIC</span>
+        <span class="tag">MP4 / M4V</span>
+        <span class="tag">MOV</span>
+        <span class="tag">WebM</span>
+        <span class="tag">MKV</span>
+      </div>
+    </section>
+
+    <!-- Honest Note / Technical Transparency Notice -->
+    <div class="honest-banner" data-reveal data-reveal-delay="540" role="note">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <line x1="12" y1="8" x2="12" y2="12"/>
+        <line x1="12" y1="16" x2="12.01" y2="16"/>
+      </svg>
+      <div>
+        <strong>Transparency Notice:</strong> This tool removes binary metadata (EXIF, XMP, IPTC, ICC, C2PA Content Credentials, AI prompts) and obscures/crops <em>visible visual</em> watermarks. Invisible watermarks based on steganography/pixel-spectrum embedding (such as Google SynthID or similar technologies) <strong>cannot be removed</strong> by this tool, and stripping metadata does not guarantee exemption from automated AI detection/labeling by third-party platforms.
+      </div>
+    </div>
+
+    <!-- Global Processing Settings & Batch Controls -->
+    <section class="controls-panel" data-reveal data-reveal-delay="620" aria-label="Cleaning Settings">
+      <div class="settings-grid">
+        <!-- Photo Mode -->
+        <div class="setting-box">
+          <label class="title" for="photoMode">Photo Cleaning Mode</label>
+          <select id="photoMode" class="select-input">
+            <option value="lossless">Lossless Binary (No Re-encode — 100% Original Quality)</option>
+            <option value="canvas">Redraw via Canvas (Re-encode — Strip All + Bake Orientation)</option>
+          </select>
+          <div id="jpegQualityWrap" class="range-row" style="display:none;">
+            <span>JPEG Quality:</span>
+            <input type="range" id="jpegQuality" min="50" max="100" value="94" />
+            <strong id="jpegQualityVal">94%</strong>
+          </div>
+          <p id="photoModeHint" class="sub-note">Directly strips EXIF, XMP, IPTC, ICC &amp; C2PA segments/chunks from the binary structure.</p>
+        </div>
+
+        <!-- Video Mode -->
+        <div class="setting-box">
+          <label class="title" for="videoMode">Video Cleaning Mode</label>
+          <select id="videoMode" class="select-input">
+            <option value="lossless">Lossless Container Box (MP4/MOV/M4V — No Re-encode)</option>
+            <option value="reencode">Re-encode via Canvas + MediaRecorder (All Formats)</option>
+          </select>
+          <div id="videoReencodeOpts" style="display:none; flex-direction:column; gap:6px; margin-top:4px;">
+            <div style="display:flex; gap:8px;">
+              <select id="videoRes" class="select-input" title="Output Resolution">
+                <option value="orig">Original Resolution</option>
+                <option value="1080">Max 1080p</option>
+                <option value="720">Max 720p</option>
+              </select>
+              <select id="videoBitrate" class="select-input" title="Video Bitrate">
+                <option value="8000000">8 Mbps (High)</option>
+                <option value="5000000" selected>5 Mbps (Standard)</option>
+                <option value="2500000">2.5 Mbps (Compact)</option>
+              </select>
+            </div>
+            <p class="sub-note warn">Warning: Re-encoding plays the video in real time in the browser; visual quality may slightly decrease and output format depends on browser support (WebM/MP4).</p>
+          </div>
+          <p id="videoModeHint" class="sub-note">Removes moov/udta, moov/meta, uuid (C2PA), trak/udta &amp; ©too boxes, then recalculates stco/co64 chunk offsets.</p>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <div class="stats-summary" id="statsSummary">
+          No files loaded yet.
+        </div>
+        <div class="btn-group">
+          <button id="btnCleanAll" class="btn btn-primary" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/>
+            </svg>
+            Clean All
+          </button>
+          <button id="btnDownloadAll" class="btn btn-secondary" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Download All Results
+          </button>
+          <button id="btnClearList" class="btn btn-danger" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            </svg>
+            Clear List
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- File List Container -->
+    <section id="fileList" class="file-list" data-reveal data-reveal-delay="700" aria-live="polite">
+      <div class="empty-state">
+        Your file queue will appear here once you select or drop files.
+      </div>
+    </section>
+
+    <!-- Static guide content: what MetadaMedia removes and how (SEO + help) -->
+    <section class="seo-content" aria-label="Guide: remove metadata from photos and videos">
+      <span class="eyebrow">Guide</span>
+      <h2>Remove metadata from photos and videos — without uploading anything</h2>
+      <p>Every photo and video you share carries hidden data: <strong>GPS coordinates</strong> of where it was taken, your phone or camera model, timestamps, editing history, and — for AI-generated media — <strong>C2PA Content Credentials</strong> and generation prompts. MetadaMedia lets you <strong>remove metadata online for free</strong>, inspect exactly what a file reveals first, and download a cleaned copy. Everything runs <strong>100% client-side in your browser</strong>: your files are never uploaded to a server, there is no account, and there are no file limits.</p>
+
+      <h3>Remove metadata from video</h3>
+      <p>Videos store metadata in container boxes — location, device info, encoder tags and, increasingly, C2PA provenance manifests added by AI generators. MetadaMedia parses the MP4/MOV structure, shows you what it finds (including an <strong>AI label detected</strong> warning when C2PA data is present), then strips the metadata boxes and recalculates chunk offsets so the video keeps playing perfectly. Because nothing is re-encoded, <strong>removing metadata from a video costs zero quality</strong>. WebM and MKV files are handled with a re-encode mode that drops metadata entirely.</p>
+
+      <h3>Remove metadata from photo: EXIF, GPS and AI prompts</h3>
+      <p>Photos leak the most: EXIF data can include the <strong>exact GPS location</strong> of your home, and PNG files from AI tools often embed the full prompt and seed. As an <strong>EXIF remover</strong>, MetadaMedia strips JPEG APP segments, PNG text chunks and WebP EXIF/XMP chunks directly from the file structure — again losslessly, so pixels are untouched. If you just want to <strong>remove GPS from a photo</strong> before posting it, drop the image in, confirm the location data in the inspector, clean, and save. Batch mode handles a whole folder of photos and videos at once.</p>
+
+      <h3>C2PA remover: strip Content Credentials and AI labels</h3>
+      <p>C2PA Content Credentials are a signed provenance record that tools like Google Flow, Veo and Adobe Firefly embed in AI-generated media. MetadaMedia detects these manifests in photos and videos and removes them along with IPTC <em>trainedAlgorithmicMedia</em> tags and AI generation parameters. One honest limit: <strong>removing metadata does not guarantee freedom from an AI label</strong> — TikTok, YouTube and Meta also run internal detection, and invisible watermarks such as SynthID live in the pixels themselves, so no metadata tool can remove them. MetadaMedia is a privacy and file-hygiene tool, not a way around disclosure rules.</p>
+
+      <h3>Metadata viewer, editor and stripper in one tool</h3>
+      <p>Most tools force a trade-off: a <strong>metadata viewer</strong> that only shows file metadata, an <strong>EXIF editor</strong> that rewrites tags one by one, or an uploader that keeps a copy of your file. MetadaMedia combines a metadata viewer, <strong>metadata editor</strong> controls and a lossless <strong>metadata stripper</strong> in a single page, so you can inspect photo metadata, video metadata and image metadata side by side, then <strong>strip metadata</strong> in bulk. Use it as a <strong>metadata cleaner</strong> before selling a camera, sharing family photos, or publishing AI-generated work: <strong>delete metadata</strong> you never meant to share, <strong>erase metadata</strong> left behind by editors, and <strong>clean metadata</strong> from a whole shoot at once.</p>
+      <p>Location data deserves special care. A photo's <strong>geotag</strong> can pinpoint your home to a few metres, and video <strong>geolocation</strong> tags do the same for places you film. MetadaMedia works as a <strong>GPS remover</strong> and <strong>geotag remover</strong>: it flags coordinates in the inspector so you can <strong>remove GPS</strong> data, <strong>remove EXIF</strong> camera details and <strong>remove C2PA</strong> provenance records before anything leaves your device. Because this <strong>metadata online</strong> tool runs locally, checking your <strong>privacy</strong> never means handing your files to a stranger's server — and the built-in <strong>watermark remover</strong> handles visible marks, while the <strong>EXIF viewer</strong> shows exactly which XMP and IPTC fields are about to go.</p>
+
+      <h3>How MetadaMedia removes metadata losslessly</h3>
+      <ol>
+        <li><strong>Drop in your files</strong> — photos (JPG, PNG, WebP, HEIC) or videos (MP4, MOV, M4V, WebM, MKV), one or many.</li>
+        <li><strong>Inspect first</strong> — see every EXIF, GPS, XMP, IPTC and C2PA item before you remove anything.</li>
+        <li><strong>Clean in one click</strong> — metadata containers are cut from the binary structure; media data is never re-encoded.</li>
+        <li><strong>Verify and download</strong> — each result is re-scanned and reported clean, with before/after file sizes.</li>
+      </ol>
+      <p>Prefer offline or batch scripting? The same engine ships as a <a href="https://github.com/shivaay20005/media-metadata-remover" target="_blank" rel="noopener noreferrer">desktop Python app and CLI on GitHub</a> — open source under the MIT license.</p>
+
+      <h3>Frequently asked questions</h3>
+      <div class="seo-faq">
+        <details>
+          <summary>How do I remove metadata from a video?</summary>
+          <p>Open MetadaMedia in your browser, drop in the video, review the metadata it finds — including C2PA Content Credentials — then click Clean and download the cleaned copy. Cleaning is lossless, so the video is not re-encoded and quality stays the same. Note that removing C2PA data does not guarantee a platform will not apply an AI label, because TikTok, YouTube and Meta also run their own internal detection.</p>
+        </details>
+        <details>
+          <summary>How do I remove metadata from a photo without uploading it?</summary>
+          <p>MetadaMedia runs 100% client-side in your browser, so your photo is never uploaded to a server. Select the image, check the EXIF data and GPS location it contains, remove what you do not want to share, and save the cleaned file locally. The desktop Python and CLI editions work fully offline too.</p>
+        </details>
+        <details>
+          <summary>Does removing metadata remove the AI label on TikTok or YouTube?</summary>
+          <p>Not necessarily. Removing metadata and C2PA Content Credentials removes those embedded signals, but TikTok, YouTube and Meta also use internal detection that keeps working after cleaning. There is no guarantee of avoiding an AI label, and realistic AI-generated content may still need to be labelled under platform rules and applicable law.</p>
+        </details>
+        <details>
+          <summary>Can MetadaMedia remove SynthID or invisible watermarks?</summary>
+          <p>No. MetadaMedia cannot remove SynthID or other invisible watermarks — those are embedded in the pixels or audio itself, not in file metadata, so a metadata cleaner cannot reach them. MetadaMedia cleans embedded metadata (EXIF, GPS, XMP, IPTC, C2PA, AI generation parameters) and can help remove visible watermarks.</p>
+        </details>
+        <details>
+          <summary>Is MetadaMedia really free, and does it upload my files?</summary>
+          <p>Yes, MetadaMedia is free with no file limits, and no, it does not upload your files. The web edition processes everything locally in your browser — your photos and videos never leave your device. If you prefer, the desktop Python app and CLI run entirely offline.</p>
+        </details>
+        <details>
+          <summary>Does removing metadata reduce photo or video quality?</summary>
+          <p>No. Metadata removal in MetadaMedia is lossless: embedded EXIF, GPS, XMP, IPTC and C2PA data is stripped from the file structure without re-encoding, so image and video quality is unchanged.</p>
+        </details>
+        <details>
+          <summary>What is the difference between a metadata viewer, editor and remover?</summary>
+          <p>A metadata viewer (or EXIF viewer) only shows the file metadata embedded in a photo or video. A metadata editor lets you change individual tags. A metadata remover — also called a metadata stripper or metadata cleaner — deletes the embedded data entirely. MetadaMedia combines all three: inspect photo metadata, video metadata and image metadata first, choose what to keep, then strip metadata losslessly in one click.</p>
+        </details>
+        <details>
+          <summary>How do I delete a geotag and erase metadata from a file permanently?</summary>
+          <p>Drop the file into MetadaMedia and check the inspector for GPS coordinates and other geolocation tags. Click Clean and MetadaMedia will delete metadata containers — EXIF, XMP, IPTC and C2PA — directly from the file structure, then re-scan the result to verify it is clean. To erase metadata permanently, replace your original with the cleaned copy; the removed geotag and device data cannot be recovered from the cleaned file.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       WATERMARK EDITOR MODAL (PHOTO & VIDEO)
+       ======================================================================== -->
+  <div id="wmModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="wmModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="wmModalTitle">Visual Watermark Remover Editor</h3>
+        <button id="btnCloseWm" class="btn btn-secondary btn-sm" aria-label="Close editor">Close</button>
+      </div>
+
+      <div class="modal-toolbar" id="wmToolbar">
+        <!-- Photo tools -->
+        <button class="tool-btn active" data-tool="blur" id="toolBlur">Box Blur</button>
+        <button class="tool-btn" data-tool="pixelate" id="toolPixelate">Box Pixelate</button>
+        <button class="tool-btn" data-tool="heal" id="toolHeal">Heal / Clone Brush</button>
+        <button class="tool-btn" data-tool="crop" id="toolCrop">Crop Area</button>
+
+        <div style="display:flex; align-items:center; gap:6px; margin-left:6px; font-size:0.78rem; color:var(--text-secondary);">
+          <span id="strengthLabel">Strength:</span>
+          <input type="range" id="wmStrength" min="6" max="45" value="20" style="width:90px; accent-color:var(--accent);" />
+        </div>
+
+        <div style="display:flex; align-items:center; gap:6px; margin-left:auto;">
+          <button class="tool-btn" id="btnZoomOut" title="Zoom Out">-</button>
+          <span id="zoomLabel" style="font-size:0.78rem; font-family:var(--font-mono); min-width:44px; text-align:center;">100%</span>
+          <button class="tool-btn" id="btnZoomIn" title="Zoom In">+</button>
+          <button class="tool-btn" id="btnUndo" disabled>Undo</button>
+          <button class="tool-btn" id="btnRedo" disabled>Redo</button>
+          <button class="tool-btn" id="btnResetWm">Reset</button>
+        </div>
+      </div>
+
+      <div class="modal-canvas-area" id="modalCanvasArea">
+        <div class="canvas-stage">
+          <canvas id="wmCanvas"></canvas>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <p id="wmHelpText" class="sub-note" style="max-width:650px;">
+          Drag a box over the watermark area to apply the effect. For Heal Brush: hold <strong>Alt + Click</strong> (or enable sample picking mode) to select a clean source area, then brush over the watermark.
+        </p>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button id="btnSamplePoint" class="btn btn-secondary btn-sm" style="display:none;">Pick Clone Sample Point</button>
+          <button id="btnApplyWm" class="btn btn-primary btn-sm">Save Watermark Changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container" aria-live="assertive"></div>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-wordmark" aria-hidden="true">METADAMEDIA</div>
+      <p>
+        <strong>MetadaMedia</strong> — 100% local client-side processing. Made with ♥️ by <a href="https://github.com/shivaay20005" target="_blank" rel="noopener noreferrer" style="color:var(--accent-bright); text-decoration:none; font-weight:650;">Shivaay</a>. Users are solely responsible for complying with platform terms of service and applicable laws regarding transparency and disclosure of AI-generated content.
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/shivaay20005/media-metadata-remover" target="_blank" rel="noopener noreferrer" aria-label="MetadaMedia source code on GitHub">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          Open source on GitHub — shivaay20005/media-metadata-remover
+        </a>
+        <a href="https://github.com/shivaay20005/media-metadata-remover/releases" target="_blank" rel="noopener noreferrer">Desktop &amp; CLI editions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       APPLICATION SCRIPT (Binary Parsers, Metadata Inspector, Lossless Cleaners,
+       Canvas/MediaRecorder Fallbacks & Interactive Watermark Editor)
+       ======================================================================== -->
+  <script>
+  (() => {
+    "use strict";
+
+    /* ========================================================================
+       1. CONSTANTS, STATE & UTILITIES
+       ======================================================================== */
+    const MAX_SAFE_BYTES = 1.5 * 1024 * 1024 * 1024; // 1.5 GB browser ArrayBuffer guard
+    const state = {
+      items: [], // Array of FileItem objects
+      isProcessingBatch: false
+    };
+
+    const $ = (sel) => document.querySelector(sel);
+    const els = {
+      dropzone: $("#dropzone"),
+      fileInput: $("#fileInput"),
+      photoMode: $("#photoMode"),
+      jpegQualityWrap: $("#jpegQualityWrap"),
+      jpegQuality: $("#jpegQuality"),
+      jpegQualityVal: $("#jpegQualityVal"),
+      photoModeHint: $("#photoModeHint"),
+      videoMode: $("#videoMode"),
+      videoReencodeOpts: $("#videoReencodeOpts"),
+      videoRes: $("#videoRes"),
+      videoBitrate: $("#videoBitrate"),
+      videoModeHint: $("#videoModeHint"),
+      statsSummary: $("#statsSummary"),
+      btnCleanAll: $("#btnCleanAll"),
+      btnDownloadAll: $("#btnDownloadAll"),
+      btnClearList: $("#btnClearList"),
+      fileList: $("#fileList"),
+      toastContainer: $("#toastContainer"),
+      // Watermark Modal
+      wmModal: $("#wmModal"),
+      wmModalTitle: $("#wmModalTitle"),
+      btnCloseWm: $("#btnCloseWm"),
+      wmCanvas: $("#wmCanvas"),
+      toolBlur: $("#toolBlur"),
+      toolPixelate: $("#toolPixelate"),
+      toolHeal: $("#toolHeal"),
+      toolCrop: $("#toolCrop"),
+      wmStrength: $("#wmStrength"),
+      strengthLabel: $("#strengthLabel"),
+      btnZoomIn: $("#btnZoomIn"),
+      btnZoomOut: $("#btnZoomOut"),
+      zoomLabel: $("#zoomLabel"),
+      btnUndo: $("#btnUndo"),
+      btnRedo: $("#btnRedo"),
+      btnResetWm: $("#btnResetWm"),
+      btnSamplePoint: $("#btnSamplePoint"),
+      btnApplyWm: $("#btnApplyWm"),
+      wmHelpText: $("#wmHelpText")
+    };
+
+    function showToast(msg, type = "info") {
+      const div = document.createElement("div");
+      div.className = `toast ${type === "error" ? "error" : type === "warn" ? "warn" : ""}`;
+      div.textContent = msg;
+      els.toastContainer.appendChild(div);
+      setTimeout(() => {
+        div.style.opacity = "0";
+        div.style.transition = "opacity 0.25s";
+        setTimeout(() => div.remove(), 260);
+      }, 4200);
+    }
+
+    function formatBytes(bytes) {
+      if (!Number.isFinite(bytes) || bytes < 0) return "0 B";
+      if (bytes < 1024) return `${bytes} B`;
+      const units = ["KB", "MB", "GB"];
+      let u = -1;
+      do { bytes /= 1024; u++; } while (bytes >= 1024 && u < units.length - 1);
+      return `${bytes.toFixed(bytes >= 100 ? 1 : 2)} ${units[u]}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function splitFilename(name) {
+      const idx = name.lastIndexOf(".");
+      if (idx <= 0) return { base: name, ext: "" };
+      return { base: name.slice(0, idx), ext: name.slice(idx + 1).toLowerCase() };
+    }
+
+    function buildCleanFilename(originalName, forcedExt = null) {
+      const { base, ext } = splitFilename(originalName);
+      const finalExt = forcedExt || ext || "bin";
+      return `${base}_cleaned.${finalExt}`;
+    }
+
+    function readAscii(u8, offset, len) {
+      let s = "";
+      const end = Math.min(u8.length, offset + len);
+      for (let i = offset; i < end; i++) {
+        const c = u8[i];
+        s += (c >= 32 && c <= 126) ? String.fromCharCode(c) : ".";
+      }
+      return s;
+    }
+
+    function decodeUtf8Safe(u8) {
+      try {
+        return new TextDecoder("utf-8", { fatal: false }).decode(u8);
+      } catch {
+        return readAscii(u8, 0, u8.length);
+      }
+    }
+
+    /* ========================================================================
+       2. FORMAT DETECTION (MAGIC BYTES)
+       ======================================================================== */
+    function detectFormat(u8, fileName) {
+      const { ext } = splitFilename(fileName);
+      if (u8.length < 12) return { kind: "unknown", format: "unknown", ext };
+
+      // JPEG: FF D8 FF
+      if (u8[0] === 0xFF && u8[1] === 0xD8 && u8[2] === 0xFF) {
+        return { kind: "image", format: "jpeg", ext: ext === "jpeg" ? "jpeg" : "jpg" };
+      }
+      // PNG: 89 50 4E 47 0D 0A 1A 0A
+      if (u8[0] === 0x89 && u8[1] === 0x50 && u8[2] === 0x4E && u8[3] === 0x47 &&
+          u8[4] === 0x0D && u8[5] === 0x0A && u8[6] === 0x1A && u8[7] === 0x0A) {
+        return { kind: "image", format: "png", ext: "png" };
+      }
+      // WebP: RIFF .... WEBP
+      if (readAscii(u8, 0, 4) === "RIFF" && readAscii(u8, 8, 4) === "WEBP") {
+        return { kind: "image", format: "webp", ext: "webp" };
+      }
+      // ISO Base Media File Format (MP4, MOV, M4V, HEIC, HEIF): .... ftyp
+      if (readAscii(u8, 4, 4) === "ftyp") {
+        const brand = readAscii(u8, 8, 4).toLowerCase();
+        const heicBrands = ["heic", "heix", "hevc", "hevx", "heim", "heis", "mif1", "msf1"];
+        if (heicBrands.includes(brand) || ext === "heic" || ext === "heif") {
+          return { kind: "image", format: "heic", ext: ext || "heic", brand };
+        }
+        if (brand === "qt  " || ext === "mov") {
+          return { kind: "video", format: "mov", ext: "mov", brand };
+        }
+        return { kind: "video", format: "mp4", ext: ext === "m4v" ? "m4v" : "mp4", brand };
+      }
+      // Matroska / WebM: 1A 45 DF A3
+      if (u8[0] === 0x1A && u8[1] === 0x45 && u8[2] === 0xDF && u8[3] === 0xA3) {
+        const headText = decodeUtf8Safe(u8.subarray(0, Math.min(64, u8.length))).toLowerCase();
+        const isWebm = headText.includes("webm") || ext === "webm";
+        return { kind: "video", format: isWebm ? "webm" : "mkv", ext: isWebm ? "webm" : "mkv" };
+      }
+
+      return { kind: "unknown", format: "unknown", ext };
+    }
+
+    /* ========================================================================
+       3. EXIF TIFF IFD PARSER (Camera, GPS, DateTime, Software, UserComment)
+       ======================================================================== */
+    function parseExifTiff(tiffBytes, entries, aiFindings) {
+      if (tiffBytes.length < 8) return;
+      const view = new DataView(tiffBytes.buffer, tiffBytes.byteOffset, tiffBytes.byteLength);
+      const endian = readAscii(tiffBytes, 0, 2);
+      const le = endian === "II";
+      if (!le && endian !== "MM") return;
+
+      const magic = view.getUint16(2, le);
+      if (magic !== 42) return;
+
+      const TAG_NAMES = {
+        0x010F: "Camera Make",
+        0x0110: "Camera Model",
+        0x0112: "Orientation",
+        0x0131: "Software",
+        0x0132: "DateTime",
+        0x013B: "Artist / Creator",
+        0x8298: "Copyright",
+        0x8769: "ExifIFDPointer",
+        0x8825: "GPSInfoIFDPointer",
+        0x9003: "DateTimeOriginal",
+        0x9004: "DateTimeDigitized",
+        0x9286: "UserComment",
+        0xA430: "CameraOwnerName",
+        0xA431: "BodySerialNumber",
+        0xA434: "LensModel"
+      };
+
+      const GPS_TAGS = {
+        0x0001: "GPSLatitudeRef",
+        0x0002: "GPSLatitude",
+        0x0003: "GPSLongitudeRef",
+        0x0004: "GPSLongitude",
+        0x0005: "GPSAltitudeRef",
+        0x0006: "GPSAltitude"
+      };
+
+      const TYPE_SIZE = { 1: 1, 2: 1, 3: 2, 4: 4, 5: 8, 7: 1, 9: 4, 10: 8 };
+      const visited = new Set();
+      const gpsRaw = {};
+
+      function readRational(off, signed = false) {
+        if (off + 8 > tiffBytes.length) return 0;
+        const num = signed ? view.getInt32(off, le) : view.getUint32(off, le);
+        const den = signed ? view.getInt32(off + 4, le) : view.getUint32(off + 4, le);
+        return den === 0 ? 0 : num / den;
+      }
+
+      function readIfd(ifdOffset, isGps = false) {
+        if (ifdOffset <= 0 || ifdOffset + 2 > tiffBytes.length || visited.has(ifdOffset)) return;
+        visited.add(ifdOffset);
+
+        const count = view.getUint16(ifdOffset, le);
+        for (let i = 0; i < count; i++) {
+          const entryOff = ifdOffset + 2 + i * 12;
+          if (entryOff + 12 > tiffBytes.length) break;
+
+          const tag = view.getUint16(entryOff, le);
+          const type = view.getUint16(entryOff + 2, le);
+          const numValues = view.getUint32(entryOff + 4, le);
+          const unitSize = TYPE_SIZE[type] || 1;
+          const totalBytes = numValues * unitSize;
+          const valOffset = totalBytes <= 4 ? entryOff + 8 : view.getUint32(entryOff + 8, le);
+
+          if (valOffset + totalBytes > tiffBytes.length) continue;
+
+          if (!isGps && tag === 0x8769) {
+            readIfd(view.getUint32(entryOff + 8, le), false);
+            continue;
+          }
+          if (!isGps && tag === 0x8825) {
+            readIfd(view.getUint32(entryOff + 8, le), true);
+            continue;
+          }
+
+          const tagName = isGps ? (GPS_TAGS[tag] || `GPS_0x${tag.toString(16)}`) : (TAG_NAMES[tag] || null);
+          let valStr = "";
+
+          if (type === 2) {
+            valStr = decodeUtf8Safe(tiffBytes.subarray(valOffset, valOffset + totalBytes)).replace(/\0+$/, "").trim();
+          } else if (type === 3 && numValues === 1) {
+            valStr = String(view.getUint16(valOffset, le));
+          } else if (type === 4 && numValues === 1) {
+            valStr = String(view.getUint32(valOffset, le));
+          } else if ((type === 5 || type === 10) && numValues >= 1) {
+            const vals = [];
+            for (let k = 0; k < Math.min(numValues, 4); k++) {
+              vals.push(readRational(valOffset + k * 8, type === 10));
+            }
+            if (isGps && (tag === 0x0002 || tag === 0x0004) && vals.length >= 3) {
+              gpsRaw[tag] = vals;
+            }
+            valStr = vals.map(v => Number.isInteger(v) ? v : v.toFixed(5)).join(", ");
+          } else if (tag === 0x9286 && type === 7) {
+            // UserComment: 8-byte encoding prefix + text
+            const rawComment = tiffBytes.subarray(valOffset, valOffset + Math.min(totalBytes, 2048));
+            const prefix = readAscii(rawComment, 0, 8);
+            const body = rawComment.subarray(8);
+            if (prefix.startsWith("UNICODE")) {
+              try {
+                valStr = new TextDecoder(le ? "utf-16le" : "utf-16be").decode(body).replace(/\0+$/, "").trim();
+              } catch {
+                valStr = decodeUtf8Safe(body).replace(/\0+$/, "").trim();
+              }
+            } else {
+              valStr = decodeUtf8Safe(body).replace(/\0+$/, "").trim();
+            }
+          }
+
+          if (isGps && (tag === 0x0001 || tag === 0x0003)) {
+            gpsRaw[tag] = valStr;
+          }
+
+          if (tagName && valStr) {
+            const isAiTag = tag === 0x9286 && checkAiKeywords(valStr);
+            entries.push({
+              category: isGps ? "GPS" : "EXIF",
+              tag: tagName,
+              value: valStr.length > 320 ? valStr.slice(0, 320) + "…" : valStr,
+              isAi: isAiTag
+            });
+            if (isAiTag) {
+              aiFindings.push(`EXIF UserComment contains AI parameters/indicators: "${valStr.slice(0, 120)}..."`);
+            }
+          }
+        }
+      }
+
+      const firstIfd = view.getUint32(4, le);
+      readIfd(firstIfd, false);
+
+      // Compute Decimal GPS Coordinates if present
+      if (gpsRaw[0x0002] && gpsRaw[0x0004]) {
+        const [latD, latM, latS] = gpsRaw[0x0002];
+        const [lonD, lonM, lonS] = gpsRaw[0x0004];
+        let lat = latD + latM / 60 + latS / 3600;
+        let lon = lonD + lonM / 60 + lonS / 3600;
+        if (gpsRaw[0x0001] === "S") lat = -lat;
+        if (gpsRaw[0x0003] === "W") lon = -lon;
+        entries.push({
+          category: "GPS",
+          tag: "Decimal Coordinates",
+          value: `${lat.toFixed(6)}, ${lon.toFixed(6)}`,
+          isAi: false
+        });
+      }
+    }
+
+    /* ========================================================================
+       4. AI LABEL & GENERATION PARAMETER DETECTION HELPERS
+       ======================================================================== */
+    function checkAiKeywords(text) {
+      if (!text) return false;
+      const lower = text.toLowerCase();
+      const patterns = [
+        "trainedalgorithmicmedia",
+        "algorithmicmedia",
+        "compositewithtrainedalgorithmicmedia",
+        "c2pa",
+        "jumbf",
+        "stable diffusion",
+        "negative prompt:",
+        "steps:",
+        "sampler:",
+        "cfg scale:",
+        "midjourney",
+        "dall-e",
+        "firefly",
+        "imagen",
+        "comfyui",
+        "automatic1111",
+        "novelai",
+        "sora",
+        "runway gen",
+        "kling ai",
+        "pika labs"
+      ];
+      return patterns.some(p => lower.includes(p));
+    }
+
+    function inspectXmlOrTextMetadata(category, label, text, entries, aiFindings) {
+      if (!text || !text.trim()) return;
+      const clean = text.replace(/\0/g, "").trim();
+
+      // Check IPTC DigitalSourceType (e.g., http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia)
+      const dstMatch = clean.match(/DigitalSourceType[^>]*>([^<]+)</i) ||
+                       clean.match(/DigitalSourceType=["']([^"']+)["']/i);
+      if (dstMatch) {
+        const dstVal = dstMatch[1].trim();
+        const isAiSource = /algorithmic|trained|synthetic|ai/i.test(dstVal);
+        entries.push({
+          category: "IPTC / XMP",
+          tag: "DigitalSourceType",
+          value: dstVal,
+          isAi: isAiSource
+        });
+        if (isAiSource) {
+          aiFindings.push(`IPTC DigitalSourceType detected: ${dstVal}`);
+        }
+      }
+
+      // Check CreatorTool / Software in XMP
+      const toolMatch = clean.match(/CreatorTool[^>]*>([^<]+)</i) ||
+                        clean.match(/CreatorTool=["']([^"']+)["']/i);
+      if (toolMatch) {
+        const toolVal = toolMatch[1].trim();
+        const isAiTool = checkAiKeywords(toolVal);
+        entries.push({
+          category: "XMP",
+          tag: "CreatorTool",
+          value: toolVal,
+          isAi: isAiTool
+        });
+        if (isAiTool) aiFindings.push(`XMP CreatorTool indicates AI: ${toolVal}`);
+      }
+
+      // General AI signature scan in text/XML
+      const aiDetected = checkAiKeywords(clean);
+      if (aiDetected && !dstMatch) {
+        aiFindings.push(`${category} (${label}) contains AI markers/parameters.`);
+      }
+
+      entries.push({
+        category,
+        tag: label,
+        value: clean.length > 360 ? clean.slice(0, 360) + "…" : clean,
+        isAi: aiDetected
+      });
+    }
+
+    /* ========================================================================
+       5. FORMAT-SPECIFIC METADATA SCANNERS (JPEG, PNG, WEBP, MP4/MOV/HEIC, WEBM/MKV)
+       ======================================================================== */
+    function scanMetadata(u8, info) {
+      const entries = [];
+      const aiFindings = [];
+
+      try {
+        if (info.format === "jpeg") {
+          scanJpeg(u8, entries, aiFindings);
+        } else if (info.format === "png") {
+          scanPng(u8, entries, aiFindings);
+        } else if (info.format === "webp") {
+          scanWebp(u8, entries, aiFindings);
+        } else if (["mp4", "mov", "heic"].includes(info.format)) {
+          scanIsoBmff(u8, entries, aiFindings);
+        } else if (["webm", "mkv"].includes(info.format)) {
+          scanMatroska(u8, entries, aiFindings);
+        }
+      } catch (err) {
+        entries.push({
+          category: "Parser",
+          tag: "Parsing Warning",
+          value: `Partial structure could not be read: ${err.message}`,
+          isAi: false
+        });
+      }
+
+      return {
+        entries,
+        aiFindings: [...new Set(aiFindings)],
+        hasAiLabel: aiFindings.length > 0
+      };
+    }
+
+    function scanJpeg(u8, entries, aiFindings) {
+      let pos = 2; // skip FF D8
+      while (pos + 4 <= u8.length) {
+        if (u8[pos] !== 0xFF) { pos++; continue; }
+        const marker = u8[pos + 1];
+        if (marker === 0xD9 || marker === 0xDA) break; // EOI or SOS (image scan data starts)
+        if (marker === 0x01 || (marker >= 0xD0 && marker <= 0xD7)) {
+          pos += 2; continue;
+        }
+        const segLen = (u8[pos + 2] << 8) | u8[pos + 3];
+        if (segLen < 2 || pos + 2 + segLen > u8.length) break;
+
+        const payload = u8.subarray(pos + 4, pos + 2 + segLen);
+
+        if (marker === 0xE1) { // APP1: EXIF or XMP
+          const header6 = readAscii(payload, 0, 6);
+          if (header6 === "Exif..") {
+            entries.push({ category: "EXIF", tag: "APP1 EXIF Segment", value: `${payload.length} bytes`, isAi: false });
+            parseExifTiff(payload.subarray(6), entries, aiFindings);
+          } else {
+            const text = decodeUtf8Safe(payload);
+            if (text.includes("ns.adobe.com/xap") || text.includes("xmpmeta")) {
+              inspectXmlOrTextMetadata("XMP", "APP1 XMP Segment", text, entries, aiFindings);
+            } else {
+              entries.push({ category: "APP1", tag: "APP1 Data", value: `${payload.length} bytes`, isAi: false });
+            }
+          }
+        } else if (marker === 0xE2) { // APP2: ICC Profile or MPF
+          const head11 = readAscii(payload, 0, 11);
+          entries.push({
+            category: "ICC",
+            tag: head11.startsWith("ICC_PROFILE") ? "ICC Color Profile (APP2)" : "APP2 Segment",
+            value: `${payload.length} bytes`,
+            isAi: false
+          });
+        } else if (marker === 0xEB) { // APP11: JUMBF / C2PA Content Credentials
+          const text = decodeUtf8Safe(payload);
+          const isC2pa = text.toLowerCase().includes("c2pa") || text.toLowerCase().includes("jumb");
+          entries.push({
+            category: "C2PA / JUMBF",
+            tag: "APP11 Segment (JUMBF)",
+            value: isC2pa ? `C2PA Content Credentials (${payload.length} bytes)` : `${payload.length} bytes`,
+            isAi: isC2pa
+          });
+          if (isC2pa) aiFindings.push("C2PA Content Credentials (APP11/JUMBF) detected in JPEG.");
+        } else if (marker === 0xED) { // APP13: Photoshop / IPTC
+          const text = decodeUtf8Safe(payload);
+          inspectXmlOrTextMetadata("IPTC", "APP13 Segment (IPTC/IRB)", text, entries, aiFindings);
+        } else if (marker === 0xFE) { // COM: Comment
+          const comment = decodeUtf8Safe(payload).trim();
+          const isAi = checkAiKeywords(comment);
+          entries.push({
+            category: "COM",
+            tag: "JPEG Comment",
+            value: comment || `${payload.length} bytes`,
+            isAi
+          });
+          if (isAi) aiFindings.push(`JPEG Comment contains AI info: "${comment.slice(0, 100)}"`);
+        }
+
+        pos += 2 + segLen;
+      }
+    }
+
+    function scanPng(u8, entries, aiFindings) {
+      const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
+      let pos = 8; // skip 8-byte PNG signature
+      const META_CHUNKS = ["tEXt", "iTXt", "zTXt", "eXIf", "iCCP", "caBX", "tIME"];
+
+      while (pos + 12 <= u8.length) {
+        const len = view.getUint32(pos, false);
+        const type = readAscii(u8, pos + 4, 4);
+        if (pos + 12 + len > u8.length) break;
+        const data = u8.subarray(pos + 8, pos + 8 + len);
+
+        if (META_CHUNKS.includes(type)) {
+          if (type === "eXIf") {
+            entries.push({ category: "EXIF", tag: "Chunk eXIf", value: `${len} bytes`, isAi: false });
+            parseExifTiff(data, entries, aiFindings);
+          } else if (type === "caBX") {
+            entries.push({ category: "C2PA", tag: "Chunk caBX (C2PA)", value: `C2PA Content Credentials (${len} bytes)`, isAi: true });
+            aiFindings.push("C2PA Content Credentials (caBX chunk) detected in PNG.");
+          } else if (type === "iCCP") {
+            const nullIdx = data.indexOf(0);
+            const profName = nullIdx > 0 ? readAscii(data, 0, nullIdx) : "ICC Profile";
+            entries.push({ category: "ICC", tag: "Chunk iCCP", value: `${profName} (${len} bytes)`, isAi: false });
+          } else if (type === "tIME") {
+            if (data.length >= 7) {
+              const yr = (data[0] << 8) | data[1];
+              const mo = String(data[2]).padStart(2, "0");
+              const dy = String(data[3]).padStart(2, "0");
+              const hr = String(data[4]).padStart(2, "0");
+              const mi = String(data[5]).padStart(2, "0");
+              entries.push({ category: "PNG", tag: "Chunk tIME", value: `${yr}-${mo}-${dy} ${hr}:${mi} UTC`, isAi: false });
+            }
+          } else if (type === "tEXt" || type === "iTXt" || type === "zTXt") {
+            const nullIdx = data.indexOf(0);
+            const keyword = nullIdx > 0 ? readAscii(data, 0, nullIdx) : type;
+            const rawVal = nullIdx >= 0 ? decodeUtf8Safe(data.subarray(nullIdx + 1)) : decodeUtf8Safe(data);
+            const cleanVal = rawVal.replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g, "").trim();
+
+            const aiKeyNames = ["parameters", "prompt", "negative_prompt", "workflow", "generation_data", "c2pa", "xml:com.adobe.xmp"];
+            const isAi = aiKeyNames.includes(keyword.toLowerCase()) || checkAiKeywords(keyword + " " + cleanVal);
+
+            if (keyword === "XML:com.adobe.xmp") {
+              inspectXmlOrTextMetadata("XMP", `PNG ${type} (${keyword})`, cleanVal, entries, aiFindings);
+            } else {
+              entries.push({
+                category: `PNG ${type}`,
+                tag: keyword,
+                value: cleanVal ? (cleanVal.length > 360 ? cleanVal.slice(0, 360) + "…" : cleanVal) : `(terkompresi, ${len} bytes)`,
+                isAi
+              });
+              if (isAi) {
+                aiFindings.push(`PNG ${type} [${keyword}] contains AI generation parameters/markers.`);
+              }
+            }
+          }
+        }
+
+        if (type === "IEND") break;
+        pos += 12 + len;
+      }
+    }
+
+    function scanWebp(u8, entries, aiFindings) {
+      const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
+      let pos = 12; // skip RIFF + size + WEBP
+      while (pos + 8 <= u8.length) {
+        const fourcc = readAscii(u8, pos, 4);
+        const size = view.getUint32(pos + 4, true);
+        const padded = size + (size % 2);
+        if (pos + 8 + size > u8.length) break;
+        const payload = u8.subarray(pos + 8, pos + 8 + size);
+
+        if (fourcc === "EXIF") {
+          entries.push({ category: "EXIF", tag: "Chunk EXIF", value: `${size} bytes`, isAi: false });
+          const start = readAscii(payload, 0, 6) === "Exif.." ? 6 : 0;
+          parseExifTiff(payload.subarray(start), entries, aiFindings);
+        } else if (fourcc === "XMP ") {
+          inspectXmlOrTextMetadata("XMP", "Chunk XMP ", decodeUtf8Safe(payload), entries, aiFindings);
+        } else if (fourcc === "ICCP") {
+          entries.push({ category: "ICC", tag: "Chunk ICCP", value: `${size} bytes`, isAi: false });
+        } else if (fourcc === "C2PA" || fourcc === "JUMB") {
+          entries.push({ category: "C2PA", tag: `Chunk ${fourcc}`, value: `C2PA Content Credentials (${size} bytes)`, isAi: true });
+          aiFindings.push(`C2PA Content Credentials (${fourcc} chunk) detected in WebP.`);
+        }
+
+        pos += 8 + padded;
+      }
+    }
+
+    function scanIsoBmff(u8, entries, aiFindings) {
+      const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
+      const C2PA_UUID_HEX = "d8fec3d61b0e483c92975828877ec481";
+
+      function walkBoxes(start, end, path) {
+        let pos = start;
+        while (pos + 8 <= end) {
+          let size = view.getUint32(pos, false);
+          const type = readAscii(u8, pos + 4, 4);
+          let headerLen = 8;
+
+          if (size === 1) {
+            if (pos + 16 > end) break;
+            const hi = view.getUint32(pos + 8, false);
+            const lo = view.getUint32(pos + 12, false);
+            size = hi * 4294967296 + lo;
+            headerLen = 16;
+          } else if (size === 0) {
+            size = end - pos;
+          }
+          if (size < headerLen || pos + size > end) break;
+
+          const bodyStart = pos + headerLen;
+          const bodyEnd = pos + size;
+          const currentPath = path ? `${path}/${type}` : type;
+
+          if (type === "uuid") {
+            let uuidHex = "";
+            for (let i = 0; i < 16 && bodyStart + i < bodyEnd; i++) {
+              uuidHex += u8[bodyStart + i].toString(16).padStart(2, "0");
+            }
+            const rawText = decodeUtf8Safe(u8.subarray(bodyStart + 16, Math.min(bodyEnd, bodyStart + 4096)));
+            const isC2pa = uuidHex === C2PA_UUID_HEX || rawText.toLowerCase().includes("c2pa") || rawText.toLowerCase().includes("jumb");
+            const isXmp = rawText.includes("ns.adobe.com/xap");
+
+            entries.push({
+              category: isC2pa ? "C2PA" : isXmp ? "XMP" : "UUID Box",
+              tag: `${currentPath} (${uuidHex})`,
+              value: isC2pa ? `C2PA Content Credentials (${size} bytes)` : isXmp ? "Embedded XMP Packet" : `${size} bytes`,
+              isAi: isC2pa || checkAiKeywords(rawText)
+            });
+            if (isC2pa) {
+              aiFindings.push(`C2PA Content Credentials (UUID box ${uuidHex}) detected.`);
+            } else if (isXmp) {
+              inspectXmlOrTextMetadata("XMP", currentPath, rawText, entries, aiFindings);
+            }
+          } else if (type === "udta" || type === "meta") {
+            const sample = decodeUtf8Safe(u8.subarray(bodyStart, Math.min(bodyEnd, bodyStart + 8192)));
+            const encoderMatch = sample.match(/\xa9too.{0,8}([A-Za-z0-9._\-\s/()]+)/);
+            const isAi = checkAiKeywords(sample);
+            entries.push({
+              category: "Container Meta",
+              tag: `Box ${currentPath}`,
+              value: encoderMatch ? `Encoder/Tool: ${encoderMatch[1].trim()} (${size} bytes)` : `${size} bytes`,
+              isAi
+            });
+            if (isAi) {
+              aiFindings.push(`Box ${currentPath} contains AI markers/software tags.`);
+            }
+            // Also inspect sub-boxes inside udta/meta if applicable
+            const subStart = type === "meta" ? bodyStart + 4 : bodyStart;
+            if (subStart + 8 <= bodyEnd) walkBoxes(subStart, bodyEnd, currentPath);
+          } else if (type === "\xa9too" || type === "cprt" || type === "\xa9day" || type === "\xa9mak" || type === "\xa9mod") {
+            const txt = decodeUtf8Safe(u8.subarray(bodyStart, bodyEnd)).replace(/[\x00-\x1F]/g, " ").trim();
+            const isAi = checkAiKeywords(txt);
+            entries.push({
+              category: "QuickTime Tag",
+              tag: currentPath,
+              value: txt || `${size} bytes`,
+              isAi
+            });
+            if (isAi) aiFindings.push(`Tag ${currentPath} mengindikasikan AI: ${txt}`);
+          } else if (["moov", "trak", "mdia", "minf", "stbl", "ilst", "edts"].includes(type)) {
+            walkBoxes(bodyStart, bodyEnd, currentPath);
+          }
+
+          pos += size;
+        }
+      }
+
+      walkBoxes(0, u8.length, "");
+    }
+
+    function scanMatroska(u8, entries, aiFindings) {
+      // Lightweight text/tag scan on header & trailer of WebM/MKV for WritingApp, MuxingApp, Tags
+      const head = decodeUtf8Safe(u8.subarray(0, Math.min(u8.length, 65536)));
+      const tailStart = Math.max(0, u8.length - 65536);
+      const tail = tailStart > 0 ? decodeUtf8Safe(u8.subarray(tailStart)) : "";
+      const combined = head + "\n" + tail;
+
+      const knownApps = ["Lavf", "HandBrake", "mkvmerge", "Google", "Chrome", "FFmpeg", "Sora", "Runway", "Kling"];
+      for (const app of knownApps) {
+        if (combined.includes(app)) {
+          const isAi = ["Sora", "Runway", "Kling"].includes(app);
+          entries.push({
+            category: "Matroska / WebM",
+            tag: "Muxing/Writing App",
+            value: `Detected marker "${app}"`,
+            isAi
+          });
+          if (isAi) aiFindings.push(`WebM/MKV contains an AI generator marker: ${app}`);
+        }
+      }
+      if (entries.length === 0) {
+        entries.push({
+          category: "Matroska / WebM",
+          tag: "Container Info",
+          value: "EBML header detected (use Re-encode mode to clean all tracks/tags).",
+          isAi: false
+        });
+      }
+    }
+
+    /* ========================================================================
+       6. LOSSLESS BINARY CLEANERS (JPEG, PNG, WEBP, MP4/MOV/M4V)
+       ======================================================================== */
+
+    // 6A. JPEG Lossless Segment Stripper
+    function cleanJpegLossless(u8) {
+      const chunks = [];
+      const removed = [];
+      chunks.push(u8.subarray(0, 2)); // SOI FF D8
+      let pos = 2;
+
+      const STRIP_MARKERS = {
+        0xE1: "APP1 (EXIF/XMP)",
+        0xE2: "APP2 (ICC Profile)",
+        0xEB: "APP11 (C2PA/JUMBF)",
+        0xED: "APP13 (IPTC)",
+        0xFE: "COM (Komentar)"
+      };
+
+      while (pos + 2 <= u8.length) {
+        if (u8[pos] !== 0xFF) {
+          // Remainder stream
+          chunks.push(u8.subarray(pos));
+          break;
+        }
+        const marker = u8[pos + 1];
+        if (marker === 0xDA || marker === 0xD9) {
+          // Start of Scan (entropy-coded image data) or EOI -> copy intact to EOF
+          chunks.push(u8.subarray(pos));
+          break;
+        }
+        if (marker === 0x01 || (marker >= 0xD0 && marker <= 0xD7)) {
+          chunks.push(u8.subarray(pos, pos + 2));
+          pos += 2;
+          continue;
+        }
+        if (pos + 4 > u8.length) throw new Error("Truncated/corrupt JPEG segment header.");
+        const segLen = (u8[pos + 2] << 8) | u8[pos + 3];
+        if (segLen < 2 || pos + 2 + segLen > u8.length) {
+          throw new Error("Invalid JPEG segment length (corrupt file).");
+        }
+
+        if (STRIP_MARKERS[marker]) {
+          removed.push(STRIP_MARKERS[marker]);
+        } else {
+          chunks.push(u8.subarray(pos, pos + 2 + segLen));
+        }
+        pos += 2 + segLen;
+      }
+
+      return { buffer: concatUint8Arrays(chunks), removed: [...new Set(removed)] };
+    }
+
+    // 6B. PNG Lossless Chunk Stripper
+    function cleanPngLossless(u8) {
+      const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
+      const chunks = [u8.subarray(0, 8)]; // 8-byte PNG signature
+      const removed = [];
+      const STRIP_CHUNKS = new Set(["tEXt", "iTXt", "zTXt", "eXIf", "iCCP", "caBX", "tIME"]);
+      let pos = 8;
+
+      while (pos + 12 <= u8.length) {
+        const len = view.getUint32(pos, false);
+        const type = readAscii(u8, pos + 4, 4);
+        const totalChunkLen = 12 + len;
+        if (pos + totalChunkLen > u8.length) {
+          throw new Error(`Truncated/corrupt PNG chunk "${type}".`);
+        }
+
+        if (STRIP_CHUNKS.has(type)) {
+          removed.push(`Chunk ${type}`);
+        } else {
+          chunks.push(u8.subarray(pos, pos + totalChunkLen));
+        }
+
+        pos += totalChunkLen;
+        if (type === "IEND") break;
+      }
+
+      return { buffer: concatUint8Arrays(chunks), removed: [...new Set(removed)] };
+    }
+
+    // 6C. WebP Lossless RIFF Chunk Stripper (with VP8X flag adjustment)
+    function cleanWebpLossless(u8) {
+      const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
+      const keptChunks = [];
+      const removed = [];
+      const STRIP_FOURCC = new Set(["EXIF", "XMP ", "ICCP", "C2PA", "JUMB"]);
+      let pos = 12;
+
+      while (pos + 8 <= u8.length) {
+        const fourcc = readAscii(u8, pos, 4);
+        const size = view.getUint32(pos + 4, true);
+        const padded = size + (size % 2);
+        if (pos + 8 + size > u8.length) {
+          throw new Error(`Corrupt/truncated WebP chunk "${fourcc}".`);
+        }
+
+        if (STRIP_FOURCC.has(fourcc)) {
+          removed.push(`Chunk ${fourcc.trim()}`);
+        } else {
+          const slice = new Uint8Array(u8.subarray(pos, Math.min(u8.length, pos + 8 + padded)));
+          // If VP8X extended header exists, clear ICC (bit 5), EXIF (bit 3), XMP (bit 2) flags
+          if (fourcc === "VP8X" && slice.length >= 12) {
+            slice[8] &= ~(0x20 | 0x08 | 0x04);
+          }
+          keptChunks.push(slice);
+        }
+        pos += 8 + padded;
+      }
+
+      const body = concatUint8Arrays(keptChunks);
+      const out = new Uint8Array(12 + body.length);
+      const outView = new DataView(out.buffer);
+      out.set([0x52, 0x49, 0x46, 0x46], 0); // RIFF
+      outView.setUint32(4, 4 + body.length, true);
+      out.set([0x57, 0x45, 0x42, 0x50], 8); // WEBP
+      out.set(body, 12);
+
+      return { buffer: out, removed: [...new Set(removed)] };
+    }
+
+    // 6D. MP4 / MOV / M4V Lossless Box Stripper + stco/co64 Chunk Offset Recalculation
+    function cleanIsoBmffLossless(u8) {
+      const view = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
+      const removed = [];
+
+      // Parse top-level and nested box tree
+      function parseTree(start, end, parentPath = "") {
+        const nodes = [];
+        let pos = start;
+        while (pos + 8 <= end) {
+          let size = view.getUint32(pos, false);
+          const type = readAscii(u8, pos + 4, 4);
+          let headerLen = 8;
+
+          if (size === 1) {
+            if (pos + 16 > end) throw new Error("Corrupt 64-bit MP4/MOV box.");
+            const hi = view.getUint32(pos + 8, false);
+            const lo = view.getUint32(pos + 12, false);
+            size = hi * 4294967296 + lo;
+            headerLen = 16;
+          } else if (size === 0) {
+            size = end - pos;
+          }
+          if (size < headerLen || pos + size > end) {
+            throw new Error(`Invalid box structure "${type}" or truncated file.`);
+          }
+
+          const path = parentPath ? `${parentPath}/${type}` : type;
+          const node = {
+            type,
+            path,
+            origStart: pos,
+            origSize: size,
+            headerLen,
+            children: null,
+            raw: null
+          };
+
+          const CONTAINER_BOXES = new Set(["moov", "trak", "mdia", "minf", "stbl", "edts", "dinf"]);
+          if (CONTAINER_BOXES.has(type)) {
+            node.children = parseTree(pos + headerLen, pos + size, path);
+          } else {
+            node.raw = new Uint8Array(u8.subarray(pos, pos + size));
+          }
+
+          nodes.push(node);
+          pos += size;
+        }
+        return nodes;
+      }
+
+      const tree = parseTree(0, u8.length);
+
+      // Filter out metadata boxes (moov/udta, moov/meta, uuid including C2PA, trak/udta, trak/meta, ©too)
+      function filterBoxes(nodes) {
+        const kept = [];
+        for (const node of nodes) {
+          const isMetaBox =
+            node.type === "udta" ||
+            node.type === "meta" ||
+            node.type === "uuid" ||
+            node.type === "\xa9too" ||
+            node.type === "XMP_";
+
+          if (isMetaBox) {
+            removed.push(`Box ${node.path}`);
+            continue;
+          }
+
+          if (node.children) {
+            node.children = filterBoxes(node.children);
+          }
+          kept.push(node);
+        }
+        return kept;
+      }
+
+      const filteredTree = filterBoxes(tree);
+
+      // Recalculate sizes bottom-up and assign new offsets
+      function computeSize(node) {
+        if (!node.children) {
+          node.newSize = node.raw.length;
+          return node.newSize;
+        }
+        let childSum = 0;
+        for (const c of node.children) childSum += computeSize(c);
+        node.newSize = 8 + childSum; // Standard 32-bit header for container boxes
+        return node.newSize;
+      }
+
+      let cursor = 0;
+      const mdatShifts = []; // { origStart, origEnd, delta }
+      const stcoNodes = [];
+
+      function assignOffsets(nodes) {
+        for (const node of nodes) {
+          node.newStart = cursor;
+          if (node.type === "mdat") {
+            mdatShifts.push({
+              origStart: node.origStart,
+              origEnd: node.origStart + node.origSize,
+              delta: node.newStart - node.origStart
+            });
+          }
+          if (node.type === "stco" || node.type === "co64") {
+            stcoNodes.push(node);
+          }
+
+          if (node.children) {
+            cursor += 8;
+            assignOffsets(node.children);
+          } else {
+            cursor += node.newSize;
+          }
+        }
+      }
+
+      for (const rootNode of filteredTree) computeSize(rootNode);
+      assignOffsets(filteredTree);
+
+      // Helper to translate original file offset -> new file offset
+      function mapOffset(oldOff) {
+        for (const seg of mdatShifts) {
+          if (oldOff >= seg.origStart && oldOff <= seg.origEnd) {
+            return oldOff + seg.delta;
+          }
+        }
+        // Fallback if offset lies outside mdat
+        const moovOrig = tree.find(n => n.type === "moov");
+        const mdatOrig = tree.find(n => n.type === "mdat");
+        const mdatNew = filteredTree.find(n => n.type === "mdat");
+        if (moovOrig && mdatOrig && mdatNew && oldOff >= mdatOrig.origStart) {
+          return oldOff + (mdatNew.newStart - mdatOrig.origStart);
+        }
+        return oldOff;
+      }
+
+      // Patch stco (32-bit chunk offsets) and co64 (64-bit chunk offsets)
+      for (const box of stcoNodes) {
+        const buf = box.raw;
+        const bView = new DataView(buf.buffer, buf.byteOffset, buf.byteLength);
+        const hLen = box.headerLen;
+        if (hLen + 8 > buf.length) continue;
+        const entryCount = bView.getUint32(hLen + 4, false);
+
+        if (box.type === "stco") {
+          for (let i = 0; i < entryCount; i++) {
+            const offPos = hLen + 8 + i * 4;
+            if (offPos + 4 > buf.length) break;
+            const oldOffset = bView.getUint32(offPos, false);
+            const newOffset = mapOffset(oldOffset);
+            bView.setUint32(offPos, newOffset >>> 0, false);
+          }
+        } else if (box.type === "co64") {
+          for (let i = 0; i < entryCount; i++) {
+            const offPos = hLen + 8 + i * 8;
+            if (offPos + 8 > buf.length) break;
+            const hi = bView.getUint32(offPos, false);
+            const lo = bView.getUint32(offPos + 4, false);
+            const oldOffset = hi * 4294967296 + lo;
+            const newOffset = mapOffset(oldOffset);
+            const newHi = Math.floor(newOffset / 4294967296);
+            const newLo = newOffset >>> 0;
+            bView.setUint32(offPos, newHi, false);
+            bView.setUint32(offPos + 4, newLo, false);
+          }
+        }
+      }
+
+      // Serialize rebuilt box tree into single Uint8Array
+      const out = new Uint8Array(cursor);
+      const outView = new DataView(out.buffer);
+      let writePos = 0;
+
+      function serialize(nodes) {
+        for (const node of nodes) {
+          if (node.children) {
+            outView.setUint32(writePos, node.newSize, false);
+            for (let i = 0; i < 4; i++) out[writePos + 4 + i] = node.type.charCodeAt(i);
+            writePos += 8;
+            serialize(node.children);
+          } else {
+            out.set(node.raw, writePos);
+            writePos += node.newSize;
+          }
+        }
+      }
+
+      serialize(filteredTree);
+      return { buffer: out, removed: [...new Set(removed)] };
+    }
+
+    function concatUint8Arrays(arrays) {
+      let total = 0;
+      for (const a of arrays) total += a.length;
+      const out = new Uint8Array(total);
+      let offset = 0;
+      for (const a of arrays) {
+        out.set(a, offset);
+        offset += a.length;
+      }
+      return out;
+    }
+
+    /* ========================================================================
+       7. RE-ENCODE CLEANERS (CANVAS FOR PHOTO & CANVAS+MEDIARECORDER FOR VIDEO)
+       ======================================================================== */
+    async function cleanPhotoViaCanvas(item, quality) {
+      const sourceCanvas = item.editedCanvas || await loadImageToCanvas(item.objectUrl);
+      const targetFormat = item.info.format === "png" ? "image/png"
+                         : item.info.format === "webp" ? "image/webp"
+                         : "image/jpeg";
+      const outExt = targetFormat === "image/png" ? "png"
+                   : targetFormat === "image/webp" ? "webp"
+                   : "jpg";
+
+      const blob = await new Promise((resolve, reject) => {
+        sourceCanvas.toBlob(
+          (b) => b ? resolve(b) : reject(new Error("Failed to encode image via Canvas.")),
+          targetFormat,
+          quality
+        );
+      });
+
+      const ab = await blob.arrayBuffer();
+      return {
+        buffer: new Uint8Array(ab),
+        blob,
+        outExt,
+        removed: ["All EXIF, XMP, IPTC, ICC, C2PA & Thumbnails (Canvas Redraw)"]
+      };
+    }
+
+    function loadImageToCanvas(url) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.onload = () => {
+          const c = document.createElement("canvas");
+          c.width = img.naturalWidth;
+          c.height = img.naturalHeight;
+          const ctx = c.getContext("2d");
+          ctx.drawImage(img, 0, 0);
+          resolve(c);
+        };
+        img.onerror = () => reject(new Error("Browser cannot decode this image (HEIC format may not be supported by your browser)."));
+        img.src = url;
+      });
+    }
+
+    async function cleanVideoViaReencode(item, onProgress) {
+      return new Promise((resolve, reject) => {
+        const video = document.createElement("video");
+        video.src = item.objectUrl;
+        video.muted = false;
+        video.playsInline = true;
+        video.crossOrigin = "anonymous";
+
+        video.onerror = () => reject(new Error("Browser failed to decode this video file for re-encoding."));
+
+        video.onloadedmetadata = async () => {
+          try {
+            const maxH = els.videoRes.value === "orig" ? 99999 : parseInt(els.videoRes.value, 10);
+            let w = video.videoWidth || 1280;
+            let h = video.videoHeight || 720;
+            if (h > maxH) {
+              w = Math.round((w * maxH) / h);
+              h = maxH;
+            }
+            // Ensure even dimensions for video codecs
+            w = w % 2 === 0 ? w : w - 1;
+            h = h % 2 === 0 ? h : h - 1;
+
+            const canvas = document.createElement("canvas");
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext("2d");
+
+            const canvasStream = canvas.captureStream(30);
+            // Attempt to preserve audio track if browser supports captureStream on video element
+            try {
+              const vidStream = video.captureStream ? video.captureStream() : (video.mozCaptureStream ? video.mozCaptureStream() : null);
+              if (vidStream) {
+                const audioTracks = vidStream.getAudioTracks();
+                audioTracks.forEach(t => canvasStream.addTrack(t));
+              }
+            } catch {
+              // Audio capture not supported in this browser context; proceed with video track
+            }
+
+            const mimeCandidates = [
+              "video/mp4;codecs=avc1",
+              "video/mp4",
+              "video/webm;codecs=vp9,opus",
+              "video/webm;codecs=vp8,opus",
+              "video/webm"
+            ];
+            const chosenMime = mimeCandidates.find(m => window.MediaRecorder && MediaRecorder.isTypeSupported(m)) || "";
+            if (!chosenMime) {
+              reject(new Error("MediaRecorder is not supported in this browser."));
+              return;
+            }
+
+            const outExt = chosenMime.includes("mp4") ? "mp4" : "webm";
+            const bitrate = parseInt(els.videoBitrate.value, 10) || 5000000;
+            const recorder = new MediaRecorder(canvasStream, { mimeType: chosenMime, videoBitsPerSecond: bitrate });
+            const chunks = [];
+
+            recorder.ondataavailable = (e) => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+            recorder.onerror = () => reject(new Error("An error occurred while re-encoding the video."));
+
+            recorder.onstop = async () => {
+              const blob = new Blob(chunks, { type: chosenMime });
+              const ab = await blob.arrayBuffer();
+              resolve({
+                buffer: new Uint8Array(ab),
+                blob,
+                outExt,
+                removed: [
+                  "All Container Metadata Boxes, C2PA UUIDs, QuickTime Tags & Encoder Info (Re-encoded)",
+                  ...(item.videoWmRegions.length ? [`${item.videoWmRegions.length} Visual Watermark Region(s) Blurred/Pixelated`] : [])
+                ]
+              });
+            };
+
+            let stopped = false;
+            function renderFrame() {
+              if (stopped) return;
+              ctx.drawImage(video, 0, 0, w, h);
+
+              // Apply video watermark blur/pixelate regions if configured
+              for (const reg of item.videoWmRegions) {
+                const rx = Math.round(reg.nx * w);
+                const ry = Math.round(reg.ny * h);
+                const rw = Math.max(4, Math.round(reg.nw * w));
+                const rh = Math.max(4, Math.round(reg.nh * h));
+                applyRegionFilter(ctx, rx, ry, rw, rh, reg.mode, reg.strength);
+              }
+
+              if (video.duration > 0) {
+                const pct = Math.min(99, Math.round((video.currentTime / video.duration) * 100));
+                onProgress(pct);
+              }
+
+              if (!video.paused && !video.ended) {
+                requestAnimationFrame(renderFrame);
+              }
+            }
+
+            video.onended = () => {
+              stopped = true;
+              onProgress(100);
+              if (recorder.state !== "inactive") recorder.stop();
+            };
+
+            // Mute element output to speakers during processing while keeping track active
+            video.volume = 0;
+            recorder.start(250);
+            await video.play();
+            renderFrame();
+          } catch (err) {
+            reject(err);
+          }
+        };
+      });
+    }
+
+    /* ========================================================================
+       8. THUMBNAIL GENERATION
+       ======================================================================== */
+    async function generateThumbnail(item) {
+      if (item.info.kind === "image") {
+        return new Promise((resolve) => {
+          const img = new Image();
+          img.onload = () => {
+            const c = document.createElement("canvas");
+            const scale = Math.min(1, 180 / Math.max(img.naturalWidth, img.naturalHeight));
+            c.width = Math.max(1, Math.round(img.naturalWidth * scale));
+            c.height = Math.max(1, Math.round(img.naturalHeight * scale));
+            c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+            resolve({ thumbUrl: c.toDataURL("image/jpeg", 0.75), canDecode: true });
+          };
+          img.onerror = () => resolve({ thumbUrl: null, canDecode: false });
+          img.src = item.objectUrl;
+        });
+      } else if (item.info.kind === "video") {
+        return new Promise((resolve) => {
+          const vid = document.createElement("video");
+          vid.src = item.objectUrl;
+          vid.muted = true;
+          vid.playsInline = true;
+          vid.preload = "metadata";
+          let settled = false;
+          const finish = (url, ok) => {
+            if (settled) return;
+            settled = true;
+            resolve({ thumbUrl: url, canDecode: ok });
+          };
+          vid.onloadeddata = () => {
+            vid.currentTime = Math.min(0.5, (vid.duration || 1) * 0.1);
+          };
+          vid.onseeked = () => {
+            try {
+              const c = document.createElement("canvas");
+              const scale = Math.min(1, 180 / Math.max(vid.videoWidth || 160, vid.videoHeight || 90));
+              c.width = Math.max(1, Math.round((vid.videoWidth || 160) * scale));
+              c.height = Math.max(1, Math.round((vid.videoHeight || 90) * scale));
+              c.getContext("2d").drawImage(vid, 0, 0, c.width, c.height);
+              finish(c.toDataURL("image/jpeg", 0.75), true);
+            } catch {
+              finish(null, true);
+            }
+          };
+          vid.onerror = () => finish(null, false);
+          setTimeout(() => finish(null, true), 3500);
+        });
+      }
+      return { thumbUrl: null, canDecode: false };
+    }
+
+    /* ========================================================================
+       9. FILE INGESTION & BATCH QUEUE MANAGEMENT
+       ======================================================================== */
+    async function handleFiles(fileList) {
+      const files = Array.from(fileList || []);
+      if (!files.length) return;
+
+      for (const file of files) {
+        if (file.size === 0) {
+          showToast(`File "${file.name}" is empty (0 bytes) and was skipped.`, "error");
+          continue;
+        }
+        if (file.size > MAX_SAFE_BYTES) {
+          showToast(`File "${file.name}" is too large (${formatBytes(file.size)}). Safe browser memory limit is 1.5 GB.`, "error");
+          continue;
+        }
+
+        const id = `item_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+        const objectUrl = URL.createObjectURL(file);
+
+        let u8;
+        try {
+          const ab = await file.arrayBuffer();
+          u8 = new Uint8Array(ab);
+        } catch {
+          showToast(`Failed to read file "${file.name}" into memory.`, "error");
+          URL.revokeObjectURL(objectUrl);
+          continue;
+        }
+
+        const info = detectFormat(u8, file.name);
+        if (info.kind === "unknown") {
+          showToast(`Unsupported file format for "${file.name}".`, "error");
+          URL.revokeObjectURL(objectUrl);
+          continue;
+        }
+
+        const initialMeta = scanMetadata(u8, info);
+        const item = {
+          id,
+          file,
+          name: file.name,
+          origSize: file.size,
+          objectUrl,
+          rawBytes: u8,
+          info,
+          thumbUrl: null,
+          canDecode: true,
+          initialMeta,
+          status: "waiting", // waiting | processing | done | error
+          statusMsg: "Waiting to clean",
+          progress: 0,
+          drawerOpen: initialMeta.hasAiLabel, // Auto-expand if AI label detected
+          // Watermark state
+          editedCanvas: null, // For image watermark edits
+          hasImageWmEdit: false,
+          videoWmRegions: [], // [{ nx, ny, nw, nh, mode, strength }]
+          // Output result
+          cleanedBlob: null,
+          cleanedSize: null,
+          cleanedFilename: null,
+          removedList: [],
+          verifyResult: null
+        };
+
+        state.items.push(item);
+        renderFileList();
+
+        // Async thumbnail & browser decode capability check
+        generateThumbnail(item).then(({ thumbUrl, canDecode }) => {
+          item.thumbUrl = thumbUrl;
+          item.canDecode = canDecode;
+          if (item.info.format === "heic" && !canDecode) {
+            item.statusMsg = "HEIC detected — browser does not support native HEIC decoding/preview.";
+          }
+          renderFileList();
+        });
+      }
+    }
+
+    /* ========================================================================
+       10. SINGLE & BATCH CLEANING EXECUTION + POST-CLEAN VERIFICATION
+       ======================================================================== */
+    async function cleanSingleItem(item) {
+      item.status = "processing";
+      item.progress = 15;
+      item.statusMsg = "Cleaning metadata...";
+      renderFileList();
+
+      // Yield to UI thread so progress renders smoothly
+      await new Promise(r => setTimeout(r, 20));
+
+      try {
+        let outBuffer, outBlob, outExt, removedList;
+
+        if (item.info.kind === "image") {
+          // If HEIC, browser cannot losslessly strip ISOBMFF image boxes cleanly without re-encode or native decode
+          if (item.info.format === "heic") {
+            if (!item.canDecode) {
+              throw new Error("This browser does not support decoding HEIC images. Convert to JPG/PNG first or use Safari.");
+            }
+            const q = parseInt(els.jpegQuality.value, 10) / 100;
+            const res = await cleanPhotoViaCanvas(item, q);
+            outBuffer = res.buffer; outBlob = res.blob; outExt = "jpg"; removedList = res.removed;
+          } else if (item.hasImageWmEdit || els.photoMode.value === "canvas") {
+            // Canvas re-encode required if watermark visual edits were applied or user chose Canvas mode
+            const q = parseInt(els.jpegQuality.value, 10) / 100;
+            const res = await cleanPhotoViaCanvas(item, q);
+            outBuffer = res.buffer;
+            outBlob = res.blob;
+            outExt = res.outExt;
+            removedList = [
+              ...res.removed,
+              ...(item.hasImageWmEdit ? ["Visual Watermark Edited via Canvas"] : [])
+            ];
+          } else {
+            // Lossless Binary Stripper (JPEG / PNG / WebP)
+            item.progress = 55;
+            renderFileList();
+            let res;
+            if (item.info.format === "jpeg") res = cleanJpegLossless(item.rawBytes);
+            else if (item.info.format === "png") res = cleanPngLossless(item.rawBytes);
+            else if (item.info.format === "webp") res = cleanWebpLossless(item.rawBytes);
+            else throw new Error("Photo format not supported in lossless mode.");
+
+            outBuffer = res.buffer;
+            outExt = item.info.ext;
+            const mime = item.info.format === "png" ? "image/png" : item.info.format === "webp" ? "image/webp" : "image/jpeg";
+            outBlob = new Blob([outBuffer], { type: mime });
+            removedList = res.removed.length ? res.removed : ["No external metadata segments found (file already clean)"];
+          }
+        } else if (item.info.kind === "video") {
+          const forceReencode = els.videoMode.value === "reencode" ||
+                                item.videoWmRegions.length > 0 ||
+                                ["webm", "mkv"].includes(item.info.format);
+
+          if (!forceReencode && ["mp4", "mov"].includes(item.info.format)) {
+            item.progress = 50;
+            item.statusMsg = "Removing metadata boxes & recalculating stco/co64 offsets...";
+            renderFileList();
+            await new Promise(r => setTimeout(r, 20));
+
+            const res = cleanIsoBmffLossless(item.rawBytes);
+            outBuffer = res.buffer;
+            outExt = item.info.ext;
+            const mime = item.info.format === "mov" ? "video/quicktime" : "video/mp4";
+            outBlob = new Blob([outBuffer], { type: mime });
+            removedList = res.removed.length ? res.removed : ["No metadata boxes found"];
+          } else {
+            item.statusMsg = "Re-encoding video in browser (please wait)...";
+            renderFileList();
+            const res = await cleanVideoViaReencode(item, (pct) => {
+              item.progress = pct;
+              item.statusMsg = `Re-encoding video... ${pct}%`;
+              const bar = document.getElementById(`prog_${item.id}`);
+              const txt = document.getElementById(`stat_${item.id}`);
+              if (bar) bar.style.width = `${pct}%`;
+              if (txt) txt.textContent = item.statusMsg;
+            });
+            outBuffer = res.buffer;
+            outBlob = res.blob;
+            outExt = res.outExt;
+            removedList = res.removed;
+          }
+        }
+
+        // Re-scan output buffer for post-clean verification
+        item.progress = 92;
+        item.statusMsg = "Re-scanning cleaned file for verification...";
+        renderFileList();
+
+        const outInfo = detectFormat(outBuffer, `cleaned.${outExt}`);
+        const reScan = scanMetadata(outBuffer, outInfo);
+
+        item.cleanedBlob = outBlob;
+        item.cleanedSize = outBuffer.length;
+        item.cleanedFilename = buildCleanFilename(item.name, outExt);
+        item.removedList = removedList;
+        item.verifyResult = {
+          isClean: reScan.entries.length === 0 && !reScan.hasAiLabel,
+          remainingEntries: reScan.entries,
+          hasAiLabel: reScan.hasAiLabel
+        };
+        item.status = "done";
+        item.progress = 100;
+        item.statusMsg = item.verifyResult.isClean
+          ? "Completed & verified CLEAN"
+          : `Completed (${reScan.entries.length} standard container tag(s) remaining)`;
+      } catch (err) {
+        item.status = "error";
+        item.progress = 0;
+        item.statusMsg = `Failed: ${err.message}`;
+        showToast(`Failed to process ${item.name}: ${err.message}`, "error");
+      }
+
+      renderFileList();
+    }
+
+    async function cleanAllItems() {
+      if (state.isProcessingBatch) return;
+      state.isProcessingBatch = true;
+      els.btnCleanAll.disabled = true;
+
+      for (const item of state.items) {
+        if (item.status !== "done") {
+          await cleanSingleItem(item);
+        }
+      }
+
+      state.isProcessingBatch = false;
+      updateGlobalControls();
+      showToast("Batch processing complete.");
+    }
+
+    function downloadSingle(item) {
+      if (!item.cleanedBlob) return;
+      const url = URL.createObjectURL(item.cleanedBlob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = item.cleanedFilename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    }
+
+    async function downloadAllCleaned() {
+      const ready = state.items.filter(i => i.status === "done" && i.cleanedBlob);
+      if (!ready.length) return;
+      showToast(`Downloading ${ready.length} cleaned file(s)...`);
+      for (let i = 0; i < ready.length; i++) {
+        downloadSingle(ready[i]);
+        await new Promise(r => setTimeout(r, 250));
+      }
+    }
+
+    /* ========================================================================
+       11. WATERMARK EDITOR (PHOTO: BLUR, PIXELATE, HEAL/CLONE, CROP + UNDO/REDO/ZOOM)
+           & VIDEO: REGION SELECTOR WITH LIVE FRAME PREVIEW
+       ======================================================================== */
+    const wmState = {
+      item: null,
+      mode: "blur", // blur | pixelate | heal | crop
+      zoom: 1,
+      history: [], // ImageData snapshots (photo)
+      redoStack: [],
+      isDrawing: false,
+      startX: 0,
+      startY: 0,
+      currX: 0,
+      currY: 0,
+      cloneSource: null, // { x, y }
+      cloneStrokeOffset: null,
+      pickingSample: false,
+      videoBaseFrame: null, // Offscreen canvas of video frame
+      videoRegions: [] // Temp regions while modal open
+    };
+
+    function applyRegionFilter(ctx, x, y, w, h, mode, strength) {
+      if (w <= 1 || h <= 1) return;
+      const cw = ctx.canvas.width;
+      const ch = ctx.canvas.height;
+      const sx = Math.max(0, Math.min(cw - 1, Math.round(x)));
+      const sy = Math.max(0, Math.min(ch - 1, Math.round(y)));
+      const sw = Math.max(1, Math.min(cw - sx, Math.round(w)));
+      const sh = Math.max(1, Math.min(ch - sy, Math.round(h)));
+
+      if (mode === "blur") {
+        // Multi-pass box/canvas blur clipped to selection rectangle
+        const off = document.createElement("canvas");
+        off.width = sw;
+        off.height = sh;
+        const octx = off.getContext("2d");
+        octx.filter = `blur(${Math.max(4, strength)}px)`;
+        // Draw slightly expanded region to avoid dark edge bleeding
+        const pad = Math.ceil(strength * 1.5);
+        const ex = Math.max(0, sx - pad);
+        const ey = Math.max(0, sy - pad);
+        const ew = Math.min(cw - ex, sw + pad * 2);
+        const eh = Math.min(ch - ey, sh + pad * 2);
+        octx.drawImage(ctx.canvas, ex, ey, ew, eh, ex - sx, ey - sy, ew, eh);
+        ctx.drawImage(off, sx, sy);
+      } else if (mode === "pixelate") {
+        const blockSize = Math.max(4, Math.round(strength * 0.9));
+        const smallW = Math.max(1, Math.floor(sw / blockSize));
+        const smallH = Math.max(1, Math.floor(sh / blockSize));
+        const off = document.createElement("canvas");
+        off.width = smallW;
+        off.height = smallH;
+        const octx = off.getContext("2d");
+        octx.imageSmoothingEnabled = false;
+        octx.drawImage(ctx.canvas, sx, sy, sw, sh, 0, 0, smallW, smallH);
+
+        ctx.save();
+        ctx.imageSmoothingEnabled = false;
+        ctx.drawImage(off, 0, 0, smallW, smallH, sx, sy, sw, sh);
+        ctx.restore();
+      }
+    }
+
+    async function openWatermarkEditor(item) {
+      wmState.item = item;
+      wmState.zoom = 1;
+      wmState.history = [];
+      wmState.redoStack = [];
+      wmState.cloneSource = null;
+      wmState.pickingSample = false;
+
+      const canvas = els.wmCanvas;
+      const ctx = canvas.getContext("2d", { willReadFrequently: true });
+
+      if (item.info.kind === "image") {
+        els.wmModalTitle.textContent = `Photo Watermark Editor — ${item.name}`;
+        els.toolHeal.style.display = "inline-flex";
+        els.toolCrop.style.display = "inline-flex";
+        els.btnSamplePoint.style.display = "none";
+        els.wmHelpText.innerHTML = 'Drag a box over the watermark to Blur/Pixelate/Crop. With <strong>Heal / Clone Brush</strong>: hold <strong>Alt + Click</strong> (or click <em>Pick Clone Sample Point</em>) to sample a clean area, then brush over the watermark.';
+
+        const base = item.editedCanvas || await loadImageToCanvas(item.objectUrl);
+        canvas.width = base.width;
+        canvas.height = base.height;
+        ctx.drawImage(base, 0, 0);
+        pushWmHistory();
+      } else {
+        els.wmModalTitle.textContent = `Video Watermark Blur/Pixelate Region — ${item.name}`;
+        els.toolHeal.style.display = "none";
+        els.toolCrop.style.display = "none";
+        els.btnSamplePoint.style.display = "none";
+        els.wmHelpText.textContent = "Drag a box on the preview frame below to mark the watermark location. Selected areas will automatically be blurred/pixelated when the video is re-encoded.";
+
+        const frameCanvas = await captureVideoPreviewFrame(item.objectUrl);
+        wmState.videoBaseFrame = frameCanvas;
+        wmState.videoRegions = JSON.parse(JSON.stringify(item.videoWmRegions || []));
+        canvas.width = frameCanvas.width;
+        canvas.height = frameCanvas.height;
+        redrawVideoWmPreview();
+      }
+
+      setWmTool("blur");
+      updateWmZoom();
+      els.wmModal.classList.add("open");
+    }
+
+    function captureVideoPreviewFrame(url) {
+      return new Promise((resolve, reject) => {
+        const v = document.createElement("video");
+        v.src = url;
+        v.muted = true;
+        v.playsInline = true;
+        v.onloadeddata = () => { v.currentTime = Math.min(1, (v.duration || 1) * 0.15); };
+        v.onseeked = () => {
+          const c = document.createElement("canvas");
+          c.width = v.videoWidth || 1280;
+          c.height = v.videoHeight || 720;
+          c.getContext("2d").drawImage(v, 0, 0, c.width, c.height);
+          resolve(c);
+        };
+        v.onerror = () => reject(new Error("Failed to load video preview frame."));
+      });
+    }
+
+    function redrawVideoWmPreview(tempRect = null) {
+      const canvas = els.wmCanvas;
+      const ctx = canvas.getContext("2d");
+      if (!wmState.videoBaseFrame) return;
+      ctx.drawImage(wmState.videoBaseFrame, 0, 0);
+
+      for (const reg of wmState.videoRegions) {
+        const rx = reg.nx * canvas.width;
+        const ry = reg.ny * canvas.height;
+        const rw = reg.nw * canvas.width;
+        const rh = reg.nh * canvas.height;
+        applyRegionFilter(ctx, rx, ry, rw, rh, reg.mode, reg.strength);
+        ctx.strokeStyle = "#00b7ff";
+        ctx.lineWidth = 2;
+        ctx.strokeRect(rx, ry, rw, rh);
+      }
+
+      if (tempRect) {
+        ctx.strokeStyle = "#f59e0b";
+        ctx.lineWidth = 2;
+        ctx.setLineDash([6, 4]);
+        ctx.strokeRect(tempRect.x, tempRect.y, tempRect.w, tempRect.h);
+        ctx.setLineDash([]);
+      }
+    }
+
+    function pushWmHistory() {
+      const ctx = els.wmCanvas.getContext("2d", { willReadFrequently: true });
+      const snap = ctx.getImageData(0, 0, els.wmCanvas.width, els.wmCanvas.height);
+      wmState.history.push(snap);
+      if (wmState.history.length > 20) wmState.history.shift();
+      wmState.redoStack = [];
+      updateUndoRedoBtns();
+    }
+
+    function updateUndoRedoBtns() {
+      if (wmState.item && wmState.item.info.kind === "video") {
+        els.btnUndo.disabled = wmState.videoRegions.length === 0;
+        els.btnRedo.disabled = true;
+      } else {
+        els.btnUndo.disabled = wmState.history.length <= 1;
+        els.btnRedo.disabled = wmState.redoStack.length === 0;
+      }
+    }
+
+    function setWmTool(tool) {
+      wmState.mode = tool;
+      [els.toolBlur, els.toolPixelate, els.toolHeal, els.toolCrop].forEach(b => {
+        b.classList.toggle("active", b.dataset.tool === tool);
+      });
+      els.btnSamplePoint.style.display = (tool === "heal" && wmState.item?.info.kind === "image") ? "inline-flex" : "none";
+      els.strengthLabel.textContent = tool === "heal" ? "Brush Size:" : "Strength:";
+    }
+
+    function updateWmZoom() {
+      const canvas = els.wmCanvas;
+      const fitScale = Math.min(1, 860 / Math.max(1, canvas.width));
+      const effective = fitScale * wmState.zoom;
+      canvas.style.width = `${Math.round(canvas.width * effective)}px`;
+      canvas.style.height = `${Math.round(canvas.height * effective)}px`;
+      els.zoomLabel.textContent = `${Math.round(wmState.zoom * 100)}%`;
+    }
+
+    function getCanvasCoords(e) {
+      const rect = els.wmCanvas.getBoundingClientRect();
+      const scaleX = els.wmCanvas.width / rect.width;
+      const scaleY = els.wmCanvas.height / rect.height;
+      return {
+        x: (e.clientX - rect.left) * scaleX,
+        y: (e.clientY - rect.top) * scaleY
+      };
+    }
+
+    function paintHealStamp(ctx, targetX, targetY) {
+      if (!wmState.cloneSource || !wmState.cloneStrokeOffset) return;
+      const radius = Math.max(6, parseInt(els.wmStrength.value, 10));
+      const srcX = targetX + wmState.cloneStrokeOffset.dx;
+      const srcY = targetY + wmState.cloneStrokeOffset.dy;
+
+      // Soft radial feathered clone brush
+      const d = radius * 2;
+      const patch = document.createElement("canvas");
+      patch.width = d;
+      patch.height = d;
+      const pctx = patch.getContext("2d");
+
+      pctx.drawImage(ctx.canvas, srcX - radius, srcY - radius, d, d, 0, 0, d, d);
+      pctx.globalCompositeOperation = "destination-in";
+      const grad = pctx.createRadialGradient(radius, radius, radius * 0.25, radius, radius, radius);
+      grad.addColorStop(0, "rgba(0,0,0,1)");
+      grad.addColorStop(1, "rgba(0,0,0,0)");
+      pctx.fillStyle = grad;
+      pctx.fillRect(0, 0, d, d);
+
+      ctx.drawImage(patch, targetX - radius, targetY - radius);
+    }
+
+    // Canvas Pointer Events
+    els.wmCanvas.addEventListener("pointerdown", (e) => {
+      if (!wmState.item) return;
+      const pt = getCanvasCoords(e);
+      const ctx = els.wmCanvas.getContext("2d", { willReadFrequently: true });
+
+      if (wmState.item.info.kind === "image" && wmState.mode === "heal") {
+        if (e.altKey || wmState.pickingSample) {
+          wmState.cloneSource = { x: pt.x, y: pt.y };
+          wmState.pickingSample = false;
+          els.btnSamplePoint.textContent = "Pick Clone Sample Point";
+          showToast(`Clone sample point set (${Math.round(pt.x)}, ${Math.round(pt.y)}).`);
+          return;
+        }
+        if (!wmState.cloneSource) {
+          showToast("Hold Alt + Click (or press 'Pick Clone Sample Point') on a clean area first.", "warn");
+          return;
+        }
+        wmState.isDrawing = true;
+        wmState.cloneStrokeOffset = {
+          dx: wmState.cloneSource.x - pt.x,
+          dy: wmState.cloneSource.y - pt.y
+        };
+        paintHealStamp(ctx, pt.x, pt.y);
+        return;
+      }
+
+      wmState.isDrawing = true;
+      wmState.startX = pt.x;
+      wmState.startY = pt.y;
+      wmState.currX = pt.x;
+      wmState.currY = pt.y;
+    });
+
+    els.wmCanvas.addEventListener("pointermove", (e) => {
+      if (!wmState.isDrawing || !wmState.item) return;
+      const pt = getCanvasCoords(e);
+      const ctx = els.wmCanvas.getContext("2d", { willReadFrequently: true });
+
+      if (wmState.item.info.kind === "image" && wmState.mode === "heal") {
+        paintHealStamp(ctx, pt.x, pt.y);
+        return;
+      }
+
+      wmState.currX = pt.x;
+      wmState.currY = pt.y;
+      const rx = Math.min(wmState.startX, wmState.currX);
+      const ry = Math.min(wmState.startY, wmState.currY);
+      const rw = Math.abs(wmState.currX - wmState.startX);
+      const rh = Math.abs(wmState.currY - wmState.startY);
+
+      if (wmState.item.info.kind === "image") {
+        const lastSnap = wmState.history[wmState.history.length - 1];
+        if (lastSnap) ctx.putImageData(lastSnap, 0, 0);
+        ctx.save();
+        ctx.strokeStyle = wmState.mode === "crop" ? "#00b7ff" : "#f59e0b";
+        ctx.lineWidth = Math.max(2, els.wmCanvas.width / 450);
+        ctx.setLineDash([8, 5]);
+        ctx.strokeRect(rx, ry, rw, rh);
+        ctx.restore();
+      } else {
+        redrawVideoWmPreview({ x: rx, y: ry, w: rw, h: rh });
+      }
+    });
+
+    els.wmCanvas.addEventListener("pointerup", () => {
+      if (!wmState.isDrawing || !wmState.item) return;
+      wmState.isDrawing = false;
+      const ctx = els.wmCanvas.getContext("2d", { willReadFrequently: true });
+
+      if (wmState.item.info.kind === "image" && wmState.mode === "heal") {
+        pushWmHistory();
+        return;
+      }
+
+      const rx = Math.max(0, Math.min(wmState.startX, wmState.currX));
+      const ry = Math.max(0, Math.min(wmState.startY, wmState.currY));
+      const rw = Math.min(els.wmCanvas.width - rx, Math.abs(wmState.currX - wmState.startX));
+      const rh = Math.min(els.wmCanvas.height - ry, Math.abs(wmState.currY - wmState.startY));
+
+      if (wmState.item.info.kind === "image") {
+        const lastSnap = wmState.history[wmState.history.length - 1];
+        if (lastSnap) ctx.putImageData(lastSnap, 0, 0);
+
+        if (rw < 5 || rh < 5) return;
+        const strength = parseInt(els.wmStrength.value, 10);
+
+        if (wmState.mode === "crop") {
+          const sx = Math.round(rx), sy = Math.round(ry), sw = Math.round(rw), sh = Math.round(rh);
+          const cropped = ctx.getImageData(sx, sy, sw, sh);
+          els.wmCanvas.width = sw;
+          els.wmCanvas.height = sh;
+          ctx.putImageData(cropped, 0, 0);
+          updateWmZoom();
+        } else {
+          applyRegionFilter(ctx, rx, ry, rw, rh, wmState.mode, strength);
+        }
+        pushWmHistory();
+      } else {
+        if (rw >= 5 && rh >= 5) {
+          wmState.videoRegions.push({
+            nx: rx / els.wmCanvas.width,
+            ny: ry / els.wmCanvas.height,
+            nw: rw / els.wmCanvas.width,
+            nh: rh / els.wmCanvas.height,
+            mode: wmState.mode === "pixelate" ? "pixelate" : "blur",
+            strength: parseInt(els.wmStrength.value, 10)
+          });
+        }
+        redrawVideoWmPreview();
+        updateUndoRedoBtns();
+      }
+    });
+
+    // Toolbar buttons
+    [els.toolBlur, els.toolPixelate, els.toolHeal, els.toolCrop].forEach(btn => {
+      btn.addEventListener("click", () => setWmTool(btn.dataset.tool));
+    });
+    els.btnSamplePoint.addEventListener("click", () => {
+      wmState.pickingSample = true;
+      els.btnSamplePoint.textContent = "Click Clean Area on Image...";
+    });
+    els.btnZoomIn.addEventListener("click", () => {
+      wmState.zoom = Math.min(3, +(wmState.zoom + 0.25).toFixed(2));
+      updateWmZoom();
+    });
+    els.btnZoomOut.addEventListener("click", () => {
+      wmState.zoom = Math.max(0.5, +(wmState.zoom - 0.25).toFixed(2));
+      updateWmZoom();
+    });
+    els.btnUndo.addEventListener("click", () => {
+      if (wmState.item?.info.kind === "video") {
+        wmState.videoRegions.pop();
+        redrawVideoWmPreview();
+        updateUndoRedoBtns();
+        return;
+      }
+      if (wmState.history.length <= 1) return;
+      const current = wmState.history.pop();
+      wmState.redoStack.push(current);
+      const prev = wmState.history[wmState.history.length - 1];
+      els.wmCanvas.width = prev.width;
+      els.wmCanvas.height = prev.height;
+      els.wmCanvas.getContext("2d").putImageData(prev, 0, 0);
+      updateWmZoom();
+      updateUndoRedoBtns();
+    });
+    els.btnRedo.addEventListener("click", () => {
+      if (!wmState.redoStack.length) return;
+      const next = wmState.redoStack.pop();
+      wmState.history.push(next);
+      els.wmCanvas.width = next.width;
+      els.wmCanvas.height = next.height;
+      els.wmCanvas.getContext("2d").putImageData(next, 0, 0);
+      updateWmZoom();
+      updateUndoRedoBtns();
+    });
+    els.btnResetWm.addEventListener("click", async () => {
+      if (!wmState.item) return;
+      if (wmState.item.info.kind === "video") {
+        wmState.videoRegions = [];
+        redrawVideoWmPreview();
+        updateUndoRedoBtns();
+      } else {
+        const base = await loadImageToCanvas(wmState.item.objectUrl);
+        els.wmCanvas.width = base.width;
+        els.wmCanvas.height = base.height;
+        els.wmCanvas.getContext("2d").drawImage(base, 0, 0);
+        wmState.history = [];
+        pushWmHistory();
+        updateWmZoom();
+      }
+    });
+    els.btnApplyWm.addEventListener("click", () => {
+      const item = wmState.item;
+      if (!item) return;
+      if (item.info.kind === "image") {
+        const saved = document.createElement("canvas");
+        saved.width = els.wmCanvas.width;
+        saved.height = els.wmCanvas.height;
+        saved.getContext("2d").drawImage(els.wmCanvas, 0, 0);
+        item.editedCanvas = saved;
+        item.hasImageWmEdit = true;
+        item.thumbUrl = saved.toDataURL("image/jpeg", 0.75);
+        item.status = "waiting";
+        item.statusMsg = "Watermark edited — ready to clean";
+        showToast("Photo watermark changes saved. Click 'Clean' to process final output.");
+      } else {
+        item.videoWmRegions = JSON.parse(JSON.stringify(wmState.videoRegions));
+        item.status = "waiting";
+        item.statusMsg = item.videoWmRegions.length
+          ? `${item.videoWmRegions.length} watermark region(s) marked (will re-encode on clean)`
+          : "Waiting to clean";
+        showToast("Video watermark region(s) saved.");
+      }
+      els.wmModal.classList.remove("open");
+      renderFileList();
+    });
+    els.btnCloseWm.addEventListener("click", () => els.wmModal.classList.remove("open"));
+
+    /* ========================================================================
+       12. UI RENDERING & EVENT WIRING
+       ======================================================================== */
+    function updateGlobalControls() {
+      const total = state.items.length;
+      const cleaned = state.items.filter(i => i.status === "done").length;
+      const aiCount = state.items.filter(i => i.initialMeta.hasAiLabel).length;
+
+      if (total === 0) {
+        els.statsSummary.textContent = "No files loaded yet.";
+      } else {
+        els.statsSummary.innerHTML = `<strong>${total}</strong> file(s) loaded &bull; <strong>${cleaned}</strong> cleaned` +
+          (aiCount > 0 ? ` &bull; <span style="color:#fca5a5;"><strong>${aiCount}</strong> AI label(s) detected</span>` : "");
+      }
+
+      els.btnCleanAll.disabled = total === 0 || state.isProcessingBatch;
+      els.btnDownloadAll.disabled = cleaned === 0;
+      els.btnClearList.disabled = total === 0 || state.isProcessingBatch;
+    }
+
+    function renderFileList() {
+      updateGlobalControls();
+
+      if (state.items.length === 0) {
+        els.fileList.innerHTML = `<div class="empty-state">Your file queue will appear here once you select or drop files.</div>`;
+        return;
+      }
+
+      els.fileList.innerHTML = state.items.map(item => {
+        const meta = item.initialMeta;
+        const aiBadge = meta.hasAiLabel
+          ? `<span class="badge badge-ai">AI LABEL DETECTED</span>`
+          : `<span class="badge badge-clean">NO AI LABEL</span>`;
+
+        const wmBadge = (item.hasImageWmEdit || item.videoWmRegions.length > 0)
+          ? `<span class="badge badge-wm">WATERMARK EDITED</span>`
+          : "";
+
+        const heicWarn = (item.info.format === "heic" && !item.canDecode)
+          ? `<span class="badge badge-warn">HEIC UNSUPPORTED BY BROWSER</span>`
+          : "";
+
+        let verifyBadge = "";
+        if (item.verifyResult) {
+          verifyBadge = item.verifyResult.isClean
+            ? `<span class="badge badge-clean">VERIFIED: CLEAN</span>`
+            : `<span class="badge badge-warn">VERIFIED: ${item.verifyResult.remainingEntries.length} REMAINING</span>`;
+        }
+
+        const sizeText = item.cleanedSize != null
+          ? `${formatBytes(item.origSize)} &rarr; <strong style="color:var(--accent);">${formatBytes(item.cleanedSize)}</strong>`
+          : formatBytes(item.origSize);
+
+        const dotClass = item.status === "processing" ? "processing"
+                       : item.status === "done" ? "done"
+                       : item.status === "error" ? "error" : "waiting";
+
+        // Metadata table rows
+        const rowsHtml = meta.entries.length === 0
+          ? `<tr><td colspan="3" style="color:var(--text-muted); text-align:center;">No EXIF, XMP, IPTC, ICC, or C2PA metadata detected in the original file.</td></tr>`
+          : meta.entries.map(e => `
+              <tr class="${e.isAi ? "row-ai" : ""}">
+                <td><strong>${escapeHtml(e.category)}</strong></td>
+                <td>${escapeHtml(e.tag)}</td>
+                <td class="mono">${escapeHtml(e.value)}</td>
+              </tr>
+            `).join("");
+
+        // Post-clean verification section
+        let verifyHtml = "";
+        if (item.verifyResult) {
+          const chips = item.removedList.map(r => `<span class="removed-chip">${escapeHtml(r)}</span>`).join("");
+          const remRows = item.verifyResult.remainingEntries.map(r =>
+            `<li><strong>${escapeHtml(r.category)}</strong> — ${escapeHtml(r.tag)}: ${escapeHtml(r.value)}</li>`
+          ).join("");
+
+          verifyHtml = `
+            <div class="drawer-section">
+              <h4>Cleaning Summary &amp; Re-Scan Verification</h4>
+              <div class="verify-box">
+                <div><strong>Re-Scan Status:</strong> ${item.verifyResult.isClean
+                  ? '<span style="color:var(--accent); font-weight:700;">CLEAN — No remaining metadata or AI labels detected.</span>'
+                  : '<span style="color:var(--warning); font-weight:700;">Some standard container metadata still detected:</span>'}
+                </div>
+                ${remRows ? `<ul style="margin-left:18px; color:var(--text-secondary); font-size:0.78rem;">${remRows}</ul>` : ""}
+                <div><strong>Removed Metadata / Segments:</strong></div>
+                <div class="chip-list">${chips}</div>
+              </div>
+            </div>
+          `;
+        }
+
+        const aiAlertHtml = meta.aiFindings.length > 0 ? `
+          <div style="background:var(--danger-soft); border:1px solid rgba(255,45,109,0.4); border-radius:8px; padding:10px 12px; font-size:0.8rem; color:#fecaca;">
+            <strong>AI Detection Details:</strong>
+            <ul style="margin-left:18px; margin-top:4px;">
+              ${meta.aiFindings.map(f => `<li>${escapeHtml(f)}</li>`).join("")}
+            </ul>
+          </div>
+        ` : "";
+
+        return `
+          <article class="file-card ${meta.hasAiLabel ? "has-ai" : ""} ${item.status === "done" ? "is-clean" : ""}" data-id="${item.id}">
+            <div class="file-main">
+              <div class="thumb-wrap">
+                ${item.thumbUrl
+                  ? `<img src="${item.thumbUrl}" alt="Thumbnail ${escapeHtml(item.name)}" />`
+                  : `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--text-muted);"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>`}
+                <span class="type-chip">${escapeHtml(item.info.ext.toUpperCase())}</span>
+              </div>
+
+              <div class="file-info">
+                <div class="file-title-row">
+                  <span class="file-name" title="${escapeHtml(item.name)}">${escapeHtml(item.name)}</span>
+                  ${aiBadge}
+                  ${verifyBadge}
+                  ${wmBadge}
+                  ${heicWarn}
+                </div>
+                <div class="file-meta-line">
+                  <span>Size: ${sizeText}</span>
+                  <span>Detected metadata: <strong>${meta.entries.length}</strong> item(s)</span>
+                </div>
+                <div class="status-line">
+                  <span class="status-dot ${dotClass}"></span>
+                  <span id="stat_${item.id}" style="color:${item.status === "error" ? "#fca5a5" : "var(--text-secondary)"};">${escapeHtml(item.statusMsg)}</span>
+                </div>
+                ${item.status === "processing" ? `
+                  <div class="progress-track">
+                    <div class="progress-fill" id="prog_${item.id}" style="width:${item.progress}%;"></div>
+                  </div>
+                ` : ""}
+              </div>
+
+              <div class="file-actions">
+                <button class="btn btn-secondary btn-sm" data-action="toggle-meta" data-id="${item.id}">
+                  ${item.drawerOpen ? "Hide Metadata" : `View Metadata (${meta.entries.length})`}
+                </button>
+                <button class="btn btn-secondary btn-sm" data-action="edit-wm" data-id="${item.id}" ${item.status === "processing" ? "disabled" : ""}>
+                  Remove Watermark
+                </button>
+                <button class="btn btn-primary btn-sm" data-action="clean" data-id="${item.id}" ${item.status === "processing" ? "disabled" : ""}>
+                  ${item.status === "done" ? "Re-Clean" : "Clean"}
+                </button>
+                ${item.status === "done" && item.cleanedBlob ? `
+                  <button class="btn btn-secondary btn-sm" style="border-color:var(--accent); color:var(--accent);" data-action="download" data-id="${item.id}">
+                    Download
+                  </button>
+                ` : ""}
+                <button class="btn btn-danger btn-sm" data-action="remove" data-id="${item.id}" title="Remove from list" ${item.status === "processing" ? "disabled" : ""}>
+                  Remove
+                </button>
+              </div>
+            </div>
+
+            <div class="meta-drawer ${item.drawerOpen ? "open" : ""}">
+              <div class="drawer-grid">
+                ${aiAlertHtml}
+                ${verifyHtml}
+                <div class="drawer-section">
+                  <h4>Detected Metadata Table (Before Cleaning)</h4>
+                  <div class="meta-table-wrap">
+                    <table class="meta-table">
+                      <thead>
+                        <tr>
+                          <th style="width:140px;">Category</th>
+                          <th style="width:220px;">Tag / Field</th>
+                          <th>Detected Value</th>
+                        </tr>
+                      </thead>
+                      <tbody>${rowsHtml}</tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // Event Delegation for File Cards
+    els.fileList.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-action]");
+      if (!btn) return;
+      const action = btn.dataset.action;
+      const id = btn.dataset.id;
+      const item = state.items.find(i => i.id === id);
+      if (!item) return;
+
+      if (action === "toggle-meta") {
+        item.drawerOpen = !item.drawerOpen;
+        renderFileList();
+      } else if (action === "edit-wm") {
+        openWatermarkEditor(item);
+      } else if (action === "clean") {
+        cleanSingleItem(item);
+      } else if (action === "download") {
+        downloadSingle(item);
+      } else if (action === "remove") {
+        URL.revokeObjectURL(item.objectUrl);
+        state.items = state.items.filter(i => i.id !== id);
+        renderFileList();
+      }
+    });
+
+    // Dropzone & File Input Listeners
+    els.dropzone.addEventListener("click", () => els.fileInput.click());
+    els.dropzone.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); els.fileInput.click(); }
+    });
+    els.fileInput.addEventListener("change", (e) => {
+      handleFiles(e.target.files);
+      els.fileInput.value = "";
+    });
+
+    ["dragenter", "dragover"].forEach(evt => {
+      els.dropzone.addEventListener(evt, (e) => {
+        e.preventDefault();
+        els.dropzone.classList.add("dragover");
+      });
+    });
+    ["dragleave", "drop"].forEach(evt => {
+      els.dropzone.addEventListener(evt, (e) => {
+        e.preventDefault();
+        els.dropzone.classList.remove("dragover");
+      });
+    });
+    els.dropzone.addEventListener("drop", (e) => {
+      if (e.dataTransfer?.files) handleFiles(e.dataTransfer.files);
+    });
+
+    // Settings & Global Action Listeners
+    els.photoMode.addEventListener("change", () => {
+      const isCanvas = els.photoMode.value === "canvas";
+      els.jpegQualityWrap.style.display = isCanvas ? "flex" : "none";
+      els.photoModeHint.textContent = isCanvas
+        ? "Redraws pixels onto a fresh Canvas (guarantees all metadata is stripped, re-compresses photo)."
+        : "Directly strips EXIF, XMP, IPTC, ICC & C2PA segments/chunks from the binary structure.";
+    });
+    els.jpegQuality.addEventListener("input", () => {
+      els.jpegQualityVal.textContent = `${els.jpegQuality.value}%`;
+    });
+
+    els.videoMode.addEventListener("change", () => {
+      const isRe = els.videoMode.value === "reencode";
+      els.videoReencodeOpts.style.display = isRe ? "flex" : "none";
+      els.videoModeHint.style.display = isRe ? "none" : "block";
+    });
+
+    els.btnCleanAll.addEventListener("click", cleanAllItems);
+    els.btnDownloadAll.addEventListener("click", downloadAllCleaned);
+    els.btnClearList.addEventListener("click", () => {
+      state.items.forEach(i => URL.revokeObjectURL(i.objectUrl));
+      state.items = [];
+      renderFileList();
+    });
+  })();
+  </script>
+
+  <!-- ========================================================================
+       MOTION LAYER (presentational only — never touches tool logic/state)
+       Framer-style springs via WAAPI + WebGL aurora shader background.
+       One central motion gate: motionAllowed({reduced, paused, hidden}).
+       Kill-switch: ?gl=0 disables the shader. ?gl=1 forces it past the
+       software-renderer gate (testing). Pause/Resume toggle persists.
+       ======================================================================== -->
+  <script>
+  (() => {
+    "use strict";
+
+    const params = new URLSearchParams(location.search);
+    const reducedMQ = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let userPaused = false;
+    try { userPaused = localStorage.getItem("metadamedia-motion") === "off"; } catch (e) { /* private mode */ }
+
+    /* ---- Central motion gate (technique: one gate for every animation) ---- */
+    const gate = {
+      get reduced() { return reducedMQ.matches; },
+      get paused() { return userPaused; },
+      get hidden() { return document.hidden; },
+      allowed() { return !this.reduced && !this.paused && !this.hidden; }
+    };
+
+    const toggleBtn = document.getElementById("motionToggle");
+    function applyMotionClass() {
+      document.body.classList.toggle("motion-on", gate.allowed());
+      document.body.classList.toggle("motion-off", userPaused || gate.reduced);
+      document.body.classList.toggle("bg-paused", !gate.allowed());
+      if (toggleBtn) {
+        toggleBtn.setAttribute("aria-pressed", String(!userPaused));
+        const label = toggleBtn.querySelector(".motion-toggle-label");
+        if (label) label.textContent = userPaused ? "Motion off" : "Motion on";
+      }
+    }
+
+    /* ---- Spring physics -> WAAPI keyframes (Framer Motion feel, vanilla) -- */
+    function springCurve(stiffness, damping) {
+      let x = 0, v = 0;
+      const dt = 1 / 120, pts = [0];
+      for (let i = 0; i < 720; i++) {
+        const a = -stiffness * (x - 1) - damping * v;
+        v += a * dt; x += v * dt; pts.push(x);
+        if (Math.abs(x - 1) < 0.0006 && Math.abs(v) < 0.0006) break;
+      }
+      pts.push(1);
+      return { pts, duration: Math.max(120, pts.length * dt * 1000) };
+    }
+
+    function animateSpring(el, opts) {
+      const o = Object.assign(
+        { x: 0, y: 0, scale: 1, opacityFrom: 0, blurFrom: 0, stiffness: 165, damping: 21, delay: 0 },
+        opts || {}
+      );
+      if (!el || !gate.allowed()) return null;
+      const { pts, duration } = springCurve(o.stiffness, o.damping);
+      const frames = pts.map((p, i) => {
+        const frame = {
+          offset: i / (pts.length - 1),
+          transform: `translate(${(o.x * (1 - p)).toFixed(2)}px, ${(o.y * (1 - p)).toFixed(2)}px) scale(${(o.scale + (1 - o.scale) * p).toFixed(4)})`,
+          opacity: Math.min(1, Math.max(0, o.opacityFrom + (1 - o.opacityFrom) * p))
+        };
+        if (o.blurFrom > 0) frame.filter = `blur(${(o.blurFrom * (1 - Math.min(1, Math.max(0, p)))).toFixed(2)}px)`;
+        return frame;
+      });
+      try {
+        return el.animate(frames, { duration, delay: o.delay, easing: "linear", fill: "backwards" });
+      } catch (e) { return null; }
+    }
+
+    /* ---- Load choreography: staggered spring reveal ----------------------- */
+    function revealOnLoad() {
+      const els = Array.from(document.querySelectorAll("[data-reveal]"));
+      els.forEach((el, i) => {
+        el.style.opacity = "1";
+        if (gate.allowed()) {
+          const custom = parseInt(el.getAttribute("data-reveal-delay"), 10);
+          animateSpring(el, {
+            y: 26, scale: 0.992, stiffness: 150, damping: 20,
+            delay: Number.isFinite(custom) ? custom : 70 + i * 95
+          });
+        }
+      });
+    }
+
+    /* ---- Hero: dynamic text cascade (eyebrow -> words -> lede -> chips) --- */
+    function heroReveal() {
+      const steps = Array.from(
+        document.querySelectorAll(".hero .hero-step, .hero .hero-word")
+      );
+      steps.forEach((el) => { el.style.opacity = "1"; });
+      if (!gate.allowed()) return;
+      const h2 = document.querySelector(".hero h2");
+      const fs = h2 ? parseFloat(getComputedStyle(h2).fontSize) || 64 : 64;
+      steps.forEach((el, i) => {
+        const isWord = el.classList.contains("hero-word");
+        animateSpring(el, {
+          y: isWord ? fs * 0.98 : 18,
+          scale: 1,
+          blurFrom: isWord ? 3 : 6,
+          stiffness: 160, damping: 22,
+          delay: 60 + i * 80
+        });
+      });
+    }
+
+    /* ---- Scroll-reveal: every other text block fades/rises into view ------
+       Presentational only. Content stays in the DOM (opacity/transform
+       only, never display/visibility). The hidden initial state is a class
+       added by JS solely when motion is allowed; no-JS, reduced-motion or
+       motion-off means everything is simply visible. Toggling motion off
+       force-reveals anything still pending. */
+    const scrollPending = new Set();
+    function forceRevealScroll() {
+      scrollPending.forEach((el) => {
+        el.classList.remove("mc-scroll-init");
+        el.style.opacity = "1";
+      });
+      scrollPending.clear();
+    }
+    function scrollReveal() {
+      const selector = [
+        ".seo-content .eyebrow", ".seo-content h2", ".seo-content h3",
+        ".seo-content > p", ".seo-content li", ".seo-faq details",
+        ".controls-panel label.title", ".controls-panel .sub-note",
+        "footer .footer-wordmark", "footer p", "footer .footer-links"
+      ].join(", ");
+      const els = Array.from(document.querySelectorAll(selector));
+      if (!gate.allowed() || !("IntersectionObserver" in window)) return;
+      els.forEach((el) => {
+        if (el.getClientRects().length === 0) return; // display:none — leave alone
+        el.classList.add("mc-scroll-init");
+        scrollPending.add(el);
+      });
+      const io = new IntersectionObserver((entries) => {
+        const entering = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) =>
+            a.target.getBoundingClientRect().top -
+            b.target.getBoundingClientRect().top);
+        entering.forEach((entry, i) => {
+          const el = entry.target;
+          io.unobserve(el);
+          scrollPending.delete(el);
+          el.classList.remove("mc-scroll-init");
+          el.style.opacity = "1";
+          if (gate.allowed()) {
+            const isHeading = /^H[23]$/.test(el.tagName);
+            animateSpring(el, {
+              y: isHeading ? 24 : 16,
+              blurFrom: isHeading ? 6 : 0,
+              stiffness: 165, damping: 22,
+              delay: Math.min(i, 6) * 70
+            });
+          }
+        });
+      }, { threshold: 0.08, rootMargin: "0px 0px 6% 0px" });
+      els.forEach((el) => io.observe(el));
+    }
+
+    /* ---- File cards, badges, drawer (observe re-renders, animate deltas) -- */
+    const seenCards = new Set();
+    const verifiedCards = new Set();
+    const pulsedBadges = new WeakSet();
+
+    function animateFileList() {
+      document.querySelectorAll("#fileList .file-card[data-id]").forEach((card) => {
+        const id = card.dataset.id;
+        if (!seenCards.has(id)) {
+          seenCards.add(id);
+          animateSpring(card, { y: 30, scale: 0.985, stiffness: 170, damping: 22 });
+          const aiBadge = card.querySelector(".badge-ai");
+          if (aiBadge && gate.allowed() && !pulsedBadges.has(aiBadge)) {
+            pulsedBadges.add(aiBadge);
+            setTimeout(() => aiBadge.classList.add("badge-pulse"), 260);
+          }
+        }
+        const verifyBadge = Array.from(card.querySelectorAll(".badge-clean"))
+          .find(b => b.textContent.includes("VERIFIED"));
+        if (verifyBadge && !verifiedCards.has(id)) {
+          verifiedCards.add(id);
+          animateSpring(verifyBadge, { scale: 0.6, opacityFrom: 0.35, stiffness: 320, damping: 18 });
+          const sizeStrong = card.querySelector(".file-meta-line strong");
+          if (sizeStrong) animateSpring(sizeStrong, { y: 6, opacityFrom: 0.4, stiffness: 280, damping: 20 });
+        }
+        const drawer = card.querySelector(".meta-drawer.open .drawer-grid");
+        if (drawer && !drawer.dataset.animated) {
+          drawer.dataset.animated = "1";
+          Array.from(drawer.children).forEach((child, i) => {
+            animateSpring(child, { y: 12, opacityFrom: 0.3, stiffness: 210, damping: 23, delay: i * 45 });
+          });
+        }
+      });
+      // Forget removed cards so re-adding the same file animates again
+      const liveIds = new Set(
+        Array.from(document.querySelectorAll("#fileList .file-card[data-id]")).map(c => c.dataset.id)
+      );
+      seenCards.forEach(id => { if (!liveIds.has(id)) { seenCards.delete(id); verifiedCards.delete(id); } });
+    }
+
+    const fileListEl = document.getElementById("fileList");
+    if (fileListEl) {
+      new MutationObserver(() => animateFileList())
+        .observe(fileListEl, { childList: true, subtree: false });
+    }
+
+    /* ---- Toasts: spring slide-in ------------------------------------------ */
+    const toastBox = document.getElementById("toastContainer");
+    if (toastBox) {
+      new MutationObserver((muts) => {
+        muts.forEach(m => m.addedNodes.forEach(node => {
+          if (node.nodeType === 1 && node.classList.contains("toast")) {
+            animateSpring(node, { x: 44, scale: 0.97, stiffness: 210, damping: 20 });
+          }
+        }));
+      }).observe(toastBox, { childList: true });
+    }
+
+    /* ---- Watermark modal: backdrop fade + dialog spring ------------------- */
+    const modal = document.getElementById("wmModal");
+    if (modal) {
+      let wasOpen = false;
+      new MutationObserver(() => {
+        const open = modal.classList.contains("open");
+        if (open && !wasOpen && gate.allowed()) {
+          modal.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 220, easing: "ease-out" });
+          const dialog = modal.querySelector(".modal-dialog");
+          if (dialog) animateSpring(dialog, { y: 26, scale: 0.965, stiffness: 190, damping: 21 });
+        }
+        wasOpen = open;
+      }).observe(modal, { attributes: true, attributeFilter: ["class"] });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modal.classList.contains("open")) {
+          const closeBtn = document.getElementById("btnCloseWm");
+          if (closeBtn) closeBtn.click();
+        }
+      });
+    }
+
+    /* ---- Magnetic buttons (fine pointers only, gate-respecting) ----------- */
+    if (window.matchMedia("(pointer: fine)").matches) {
+      document.querySelectorAll(".btn-primary, .github-link").forEach((el) => {
+        el.addEventListener("pointermove", (e) => {
+          if (!gate.allowed() || el.disabled) return;
+          const r = el.getBoundingClientRect();
+          const dx = (e.clientX - r.left - r.width / 2) / r.width;
+          const dy = (e.clientY - r.top - r.height / 2) / r.height;
+          el.style.transform =
+            `translate(${(dx * 7).toFixed(1)}px, ${(dy * 5 - 1.5).toFixed(1)}px)`;
+        });
+        el.addEventListener("pointerleave", () => { el.style.transform = ""; });
+      });
+    }
+
+    /* ---- Dropzone pointer glow -------------------------------------------- */
+    const dropzone = document.getElementById("dropzone");
+    if (dropzone) {
+      dropzone.addEventListener("pointermove", (e) => {
+        const r = dropzone.getBoundingClientRect();
+        dropzone.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100) + "%");
+        dropzone.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100) + "%");
+      });
+    }
+
+    /* ---- Stats numbers count up ------------------------------------------- */
+    const statsEl = document.getElementById("statsSummary");
+    if (statsEl) {
+      let animating = false;
+      const prev = new Map();
+      new MutationObserver(() => {
+        if (animating || !gate.allowed()) return;
+        const strongs = statsEl.querySelectorAll("strong");
+        strongs.forEach((s, idx) => {
+          const target = parseInt(s.textContent, 10);
+          if (Number.isNaN(target)) return;
+          const from = prev.get(idx) || 0;
+          prev.set(idx, target);
+          if (from === target) return;
+          animating = true;
+          const t0 = performance.now(), dur = 520;
+          const tick = (now) => {
+            const p = Math.min(1, (now - t0) / dur);
+            const eased = 1 - Math.pow(1 - p, 3);
+            s.textContent = String(Math.round(from + (target - from) * eased));
+            if (p < 1 && gate.allowed()) requestAnimationFrame(tick);
+            else { s.textContent = String(target); animating = false; }
+          };
+          requestAnimationFrame(tick);
+        });
+      }).observe(statsEl, { childList: true, subtree: true, characterData: true });
+    }
+
+    /* ========================================================================
+       WEBGL NEON NEBULA SHADER BACKGROUND (blue/cyan/magenta, clearly alive)
+       Gates: ?gl=0 kill-switch · real-GPU check (no software rendering)
+       · prefers-reduced-motion / motion-off = one static frame
+       · pause on hidden/paused · DPR capped at 1.5 + pixel budget
+       · animated CSS aurora fallback always underneath (no-WebGL phones
+         still get a moving background).
+       ======================================================================== */
+    const shader = {
+      gl: null, raf: 0, running: false, startStamp: 0, elapsed: 0, loc: {},
+      mouse: { x: 0.5, y: 0.5, tx: 0.5, ty: 0.5 }
+    };
+    window.addEventListener("pointermove", (e) => {
+      shader.mouse.tx = e.clientX / Math.max(1, window.innerWidth);
+      shader.mouse.ty = 1 - e.clientY / Math.max(1, window.innerHeight);
+    }, { passive: true });
+
+    function initShader() {
+      const canvas = document.getElementById("bgShader");
+      if (!canvas) return false;
+      if (params.get("gl") === "0") { canvas.remove(); return false; }
+
+      let gl = null;
+      try {
+        gl = canvas.getContext("webgl", { antialias: false, alpha: false, powerPreference: "low-power" })
+          || canvas.getContext("experimental-webgl");
+      } catch (e) { gl = null; }
+      if (!gl) { canvas.remove(); return false; }
+
+      // Real-GPU gate: never burn CPU on software rasterizers
+      const dbg = gl.getExtension("WEBGL_debug_renderer_info");
+      const renderer = dbg ? String(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) || "") : "";
+      const isSoftware = /swiftshader|llvmpipe|software|microsoft basic/i.test(renderer);
+      if (isSoftware && params.get("gl") !== "1") { canvas.remove(); return false; }
+
+      const vsSrc = "attribute vec2 a_pos; void main(){ gl_Position = vec4(a_pos, 0.0, 1.0); }";
+      const fsSrc = [
+        "precision highp float;",
+        "uniform vec2 u_res;",
+        "uniform float u_time;",
+        "uniform vec2 u_mouse;",
+        "float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }",
+        "float noise(vec2 p){",
+        "  vec2 i = floor(p), f = fract(p);",
+        "  f = f * f * (3.0 - 2.0 * f);",
+        "  return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x),",
+        "             mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);",
+        "}",
+        "float fbm(vec2 p){",
+        "  float v = 0.0, a = 0.5;",
+        "  for (int i = 0; i < 5; i++){ v += a * noise(p); p = p * 2.03 + vec2(1.7, 9.2); a *= 0.5; }",
+        "  return v;",
+        "}",
+        "void main(){",
+        "  vec2 uv = gl_FragCoord.xy / u_res;",
+        "  vec2 p = uv; p.x *= u_res.x / u_res.y;",
+        "  float t = u_time * 0.10;",
+        "  vec2 mOff = (u_mouse - 0.5) * 0.45;",
+        "  float n  = fbm(p * 1.5 + vec2(t * 0.9, -t * 0.55) + mOff);",
+        "  float n2 = fbm(p * 2.6 - vec2(t * 0.65, t * 0.45) + n * 1.7);",
+        "  float n3 = fbm(p * 1.1 + vec2(-t * 0.4, t * 0.3) + 4.7);",
+        "  float band = smoothstep(0.22, 0.88, n2);",
+        "  float ribbon = pow(band, 1.7);",
+        "  float curtain = pow(0.5 + 0.5 * sin((p.x * 1.25 + n * 3.4 - t * 1.9) * 3.14159), 3.0);",
+        "  float env = 0.38 + 0.62 * smoothstep(0.0, 0.95, uv.y);",
+        "  float dim = 0.42 + 0.58 * smoothstep(0.14, 0.60, abs(uv.x - 0.5));",
+        "  vec3 base = mix(vec3(0.008, 0.016, 0.038), vec3(0.016, 0.038, 0.082), uv.y);",
+        "  vec3 neonBlue = vec3(0.0, 0.62, 1.0);",
+        "  vec3 cyan = vec3(0.10, 0.88, 0.96);",
+        "  vec3 magenta = vec3(1.0, 0.16, 0.62);",
+        "  vec3 ice = vec3(0.55, 0.92, 1.0);",
+        "  vec3 col = base;",
+        "  col += neonBlue * ribbon * 0.34 * env * dim;",
+        "  col += cyan * pow(band, 2.6) * 0.30 * env * dim;",
+        "  col += ice * pow(band, 5.0) * 0.22 * env * dim;",
+        "  col += magenta * smoothstep(0.58, 0.95, n3) * ribbon * 0.22 * env * dim;",
+        "  col += cyan * curtain * band * 0.13 * env * dim;",
+        "  col += neonBlue * smoothstep(0.70, 1.0, n) * 0.10 * dim;",
+        "  float pd = max(0.0, 1.0 - length(uv - u_mouse) * 1.6);",
+        "  col += cyan * pd * pd * 0.16;",
+        "  float vig = 1.0 - smoothstep(0.42, 1.30, length(uv - vec2(0.5, 0.42)));",
+        "  col *= mix(0.72, 1.0, vig);",
+        "  col += (hash(gl_FragCoord.xy + fract(u_time)) - 0.5) * 0.012;",
+        "  gl_FragColor = vec4(col, 1.0);",
+        "}"
+      ].join("\n");
+
+      function compile(type, src) {
+        const sh = gl.createShader(type);
+        gl.shaderSource(sh, src);
+        gl.compileShader(sh);
+        if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) return null;
+        return sh;
+      }
+      const vs = compile(gl.VERTEX_SHADER, vsSrc);
+      const fs = compile(gl.FRAGMENT_SHADER, fsSrc);
+      if (!vs || !fs) { canvas.remove(); return false; }
+      const prog = gl.createProgram();
+      gl.attachShader(prog, vs);
+      gl.attachShader(prog, fs);
+      gl.linkProgram(prog);
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { canvas.remove(); return false; }
+      gl.useProgram(prog);
+
+      const buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+      const aPos = gl.getAttribLocation(prog, "a_pos");
+      gl.enableVertexAttribArray(aPos);
+      gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+      shader.gl = gl;
+      shader.canvas = canvas;
+      shader.loc.res = gl.getUniformLocation(prog, "u_res");
+      shader.loc.time = gl.getUniformLocation(prog, "u_time");
+      shader.loc.mouse = gl.getUniformLocation(prog, "u_mouse");
+      resizeShader();
+      return true;
+    }
+
+    function resizeShader() {
+      if (!shader.gl) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      let w = Math.max(1, Math.floor(window.innerWidth * dpr));
+      let h = Math.max(1, Math.floor(window.innerHeight * dpr));
+      // Pixel budget: the nebula is soft, cap fill cost on big displays
+      const maxPx = 2200000;
+      if (w * h > maxPx) {
+        const s = Math.sqrt(maxPx / (w * h));
+        w = Math.max(1, Math.floor(w * s));
+        h = Math.max(1, Math.floor(h * s));
+      }
+      if (shader.canvas.width !== w || shader.canvas.height !== h) {
+        shader.canvas.width = w;
+        shader.canvas.height = h;
+        shader.gl.viewport(0, 0, w, h);
+      }
+    }
+
+    function drawShader(timeSec) {
+      if (!shader.gl) return;
+      const m = shader.mouse;
+      m.x += (m.tx - m.x) * 0.045;
+      m.y += (m.ty - m.y) * 0.045;
+      shader.gl.uniform2f(shader.loc.res, shader.canvas.width, shader.canvas.height);
+      shader.gl.uniform1f(shader.loc.time, timeSec);
+      if (shader.loc.mouse) shader.gl.uniform2f(shader.loc.mouse, m.x, m.y);
+      shader.gl.drawArrays(shader.gl.TRIANGLES, 0, 3);
+    }
+
+    function shaderLoop(now) {
+      if (!shader.running) return;
+      if (!gate.allowed()) { stopShader(); return; }
+      const t = shader.elapsed + (now - shader.startStamp) / 1000;
+      drawShader(t);
+      shader.raf = requestAnimationFrame(shaderLoop);
+    }
+
+    function startShader() {
+      if (!shader.gl || shader.running) return;
+      if (gate.reduced || userPaused) { // one good static frame, then still
+        resizeShader();
+        drawShader(14.0);
+        shader.canvas.classList.add("on");
+        return;
+      }
+      if (!gate.allowed()) return;
+      shader.running = true;
+      shader.startStamp = performance.now();
+      shader.canvas.classList.add("on");
+      shader.raf = requestAnimationFrame(shaderLoop);
+    }
+
+    function stopShader() {
+      if (shader.running) {
+        shader.elapsed += (performance.now() - shader.startStamp) / 1000;
+      }
+      shader.running = false;
+      cancelAnimationFrame(shader.raf);
+    }
+
+    /* ---- Toggle + lifecycle ------------------------------------------------ */
+    if (toggleBtn) {
+      toggleBtn.addEventListener("click", () => {
+        userPaused = !userPaused;
+        try { localStorage.setItem("metadamedia-motion", userPaused ? "off" : "on"); } catch (e) {}
+        applyMotionClass();
+        if (userPaused) { stopShader(); forceRevealScroll(); } else startShader();
+      });
+    }
+    document.addEventListener("visibilitychange", () => {
+      applyMotionClass();
+      if (document.hidden) stopShader(); else startShader();
+    });
+    if (reducedMQ.addEventListener) {
+      reducedMQ.addEventListener("change", () => {
+        applyMotionClass();
+        if (gate.reduced) forceRevealScroll();
+        stopShader();
+        startShader();
+      });
+    }
+    let resizeTimer = 0;
+    window.addEventListener("resize", () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        resizeShader();
+        if ((gate.reduced || userPaused) && shader.gl) drawShader(14.0);
+      }, 140);
+    });
+
+    /* ---- Boot -------------------------------------------------------------- */
+    applyMotionClass();
+    heroReveal();
+    revealOnLoad();
+    scrollReveal();
+    if (initShader()) {
+      document.body.classList.add("shader-on"); // blobs rest behind canvas
+      startShader();
+    }
+
+    // Test/inspection hook (read-only state)
+    window.__metadamediaMotion = {
+      gate,
+      shaderReady: () => !!shader.gl,
+      shaderRunning: () => shader.running,
+      shaderCanvasPresent: () => !!document.getElementById("bgShader")
+    };
+  })();
+  </script>
+</body>
+</html>
