@@ -2,9 +2,9 @@
 
 > MetadaMedia (`media-metadata-remover`) is a free, MIT-licensed, 100% local & client-side tool for inspecting and stripping hidden metadata, GPS coordinates, C2PA Content Credentials, AI generation parameters, and visible watermarks from photos and videos. No files are ever uploaded to a server.
 
-- Live Web App: https://shivaay20005.github.io/media-metadata-remover/
-- GitHub Repository: https://github.com/shivaay20005/media-metadata-remover
-- Summary Index: https://shivaay20005.github.io/media-metadata-remover/llms.txt
+- Live Web App: https://metadataremove.vercel.app/
+- GitHub Repository: https://github.com/Shivaay20005/media-metadata-remover
+- Summary Index: https://metadataremove.vercel.app/llms.txt
 - Maintainer: Shivaay (https://github.com/shivaay20005)
 
 ---

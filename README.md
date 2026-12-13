@@ -10,13 +10,13 @@
 
 EXIF · GPS · XMP · IPTC · ICC · **C2PA Content Credentials** · AI generation parameters
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live-Demo-00d4ff?style=for-the-badge)](https://shivaay20005.github.io/media-metadata-remover/)
+[![Live Demo](https://img.shields.io/badge/🚀_Live-Demo-00d4ff?style=for-the-badge)](https://metadataremove.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-ff2ea6?style=for-the-badge)](LICENSE)
 [![100% Client-Side](https://img.shields.io/badge/100%25-Client--Side-0891b2?style=for-the-badge)](#-privacy-by-design)
 [![No Upload](https://img.shields.io/badge/No_Upload-No_Account-0e7490?style=for-the-badge)](#-privacy-by-design)
 [![Single File](https://img.shields.io/badge/Single_File-Zero_Dependencies-155e75?style=for-the-badge)](#-install)
 
-**[▶ Try it live](https://shivaay20005.github.io/media-metadata-remover/)** — hosted on GitHub Pages, no install, no account, files never leave your device.
+**[▶ Try it live](https://metadataremove.vercel.app/)** — hosted on Vercel, no install, no account, files never leave your device.
 
 </div>
 
@@ -69,10 +69,10 @@ A canvas re-encode mode is also available when you want *everything* gone, at th
 
 ### Web edition (zero install)
 
-Open the **[live GitHub Pages site](https://shivaay20005.github.io/media-metadata-remover/)** or download `index.html` and open it in any modern browser. One file, zero dependencies, works completely offline.
+Open the **[live site on Vercel](https://metadataremove.vercel.app/)** (or download `index.html` and open it in any modern browser). One file, zero dependencies, works completely offline.
 
-- **GitHub Pages:** `.github/workflows/pages.yml` automatically deploys on every push to `main`.
-- **Vercel:** Ready out-of-the-box via [`vercel.json`](vercel.json) — import `Shivaay20005/media-metadata-remover` on [vercel.com/new](https://vercel.com/new) and click **Deploy** (zero config needed).
+- **Vercel (Primary):** `https://metadataremove.vercel.app/` — auto-deploys via [`vercel.json`](vercel.json).
+- **GitHub Pages (Mirror):** `.github/workflows/pages.yml` automatically deploys on every push to `main`.
 
 ### Terminal (CLI + desktop)
 

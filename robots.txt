@@ -43,4 +43,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://shivaay20005.github.io/media-metadata-remover/sitemap.xml
+Sitemap: https://metadataremove.vercel.app/sitemap.xml

@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://shivaay20005.github.io/media-metadata-remover/</loc>
+    <loc>https://metadataremove.vercel.app/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://shivaay20005.github.io/media-metadata-remover/llms.txt</loc>
+    <loc>https://metadataremove.vercel.app/llms.txt</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shivaay20005.github.io/media-metadata-remover/llms-full.txt</loc>
+    <loc>https://metadataremove.vercel.app/llms-full.txt</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

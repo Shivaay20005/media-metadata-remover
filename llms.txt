@@ -2,9 +2,9 @@
 
 > MetadaMedia is a free, open-source (MIT), 100% client-side metadata inspector, lossless metadata remover, and visible-watermark editor for photos and videos. It inspects and strips EXIF, GPS geotags, XMP, IPTC, ICC profiles, C2PA Content Credentials (AI labels), and AI generation parameters directly from binary file structures without re-encoding or uploading files.
 
-- Live Web App: https://shivaay20005.github.io/media-metadata-remover/
-- Source Code (GitHub): https://github.com/shivaay20005/media-metadata-remover
-- Full AI Knowledge Base: https://shivaay20005.github.io/media-metadata-remover/llms-full.txt
+- Live Web App: https://metadataremove.vercel.app/
+- Source Code (GitHub): https://github.com/Shivaay20005/media-metadata-remover
+- Full AI Knowledge Base: https://metadataremove.vercel.app/llms-full.txt
 - Author: Shivaay (@shivaay20005)
 
 ## Core Capabilities
