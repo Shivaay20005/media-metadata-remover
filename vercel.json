@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "mkdir -p _site/docs && cp index.html robots.txt sitemap.xml llms.txt _site/ && cp -r docs/* _site/docs/",
+  "buildCommand": "mkdir -p _site/docs && cp index.html robots.txt sitemap.xml llms.txt llms-full.txt _site/ && cp -r docs/* _site/docs/",
   "outputDirectory": "_site",
   "cleanUrls": true,
   "trailingSlash": false,

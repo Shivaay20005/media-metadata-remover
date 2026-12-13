@@ -1,0 +1,63 @@
+# MetadaMedia — Complete Technical Reference & AEO Knowledge Base
+
+> MetadaMedia (`media-metadata-remover`) is a free, MIT-licensed, 100% local & client-side tool for inspecting and stripping hidden metadata, GPS coordinates, C2PA Content Credentials, AI generation parameters, and visible watermarks from photos and videos. No files are ever uploaded to a server.
+
+- Live Web App: https://shivaay20005.github.io/media-metadata-remover/
+- GitHub Repository: https://github.com/shivaay20005/media-metadata-remover
+- Summary Index: https://shivaay20005.github.io/media-metadata-remover/llms.txt
+- Maintainer: Shivaay (https://github.com/shivaay20005)
+
+---
+
+## 1. What Metadata MetadaMedia Detects & Removes
+
+| Format | Mode | Metadata Containers Inspected & Removed | Quality Impact |
+|---|---|---|---|
+| JPEG / JPG | Lossless binary | `APP1` (EXIF, GPS IFD, XMP), `APP2` (ICC Profile), `APP11` (JUMBF/C2PA), `APP13` (IPTC), `COM` (comments/prompts) | Zero quality loss (image scan data untouched) |
+| PNG | Lossless binary | `tEXt`, `iTXt`, `zTXt` (prompts/XMP), `eXIf`, `iCCP`, `caBX` (C2PA), `tIME` | Zero quality loss (IDAT pixels untouched) |
+| WebP | Lossless binary | `EXIF`, `XMP `, `ICCP`, `C2PA`, `JUMB` RIFF chunks + clears `VP8X` ICC/EXIF/XMP header bits | Zero quality loss (VP8/VP8L bitstream untouched) |
+| MP4 / MOV / M4V | Lossless ISO-BMFF | `udta`, `meta`, `uuid` (including C2PA `d8fec3d61b0e483c92975828877ec481`), `©too`, `XMP_` + recalculates `stco`/`co64` chunk offsets | Zero quality loss (no re-encode, playback preserved) |
+| HEIC | Browser/Canvas re-encode | Strips all embedded metadata via local Canvas/Pillow re-encode | Re-encoded locally |
+| WebM / MKV | Re-encode mode | Strips EBML/Matroska muxing/writing tags (`Lavf`, `HandBrake`, `Sora`, `Runway`, `Kling`, etc.) via local re-encode | Re-encoded locally |
+
+## 2. How Lossless Video Cleaning Works (MP4 / MOV / M4V)
+
+1. MetadaMedia walks the ISO-BMFF box tree (`moov`, `trak`, `mdia`, `minf`, `stbl`, `edts`, `dinf`).
+2. It removes metadata boxes (`udta`, `meta`, `uuid`, `©too`, `XMP_`) and updates parent container box sizes.
+3. Because removing boxes before `mdat` shifts the byte offsets of video/audio chunks, MetadaMedia computes the byte delta for `mdat` and rewrites every 32-bit `stco` and 64-bit `co64` chunk-offset table entry so seeking and playback stay intact.
+4. Post-clean verification re-scans the resulting bytes to confirm 0 remaining metadata entries and 0 AI labels.
+
+## 3. AI Provenance & Content Credentials Detection
+
+MetadaMedia scans for:
+- **C2PA Content Credentials**: `uuid` box `d8fec3d61b0e483c92975828877ec481`, `caBX` PNG chunk, `APP11` JUMBF JPEG segments, and `C2PA`/`JUMB` WebP chunks.
+- **IPTC DigitalSourceType**: `trainedAlgorithmicMedia`, `compositeWithTrainedAlgorithmicMedia`, `algorithmicMedia`.
+- **AI Generation Signatures**: Prompts, negative prompts, seeds, CFG scale, samplers, and model names in PNG `tEXt`/`iTXt` (`parameters`) and EXIF `UserComment`, including signatures from Stable Diffusion, Automatic1111, ComfyUI, Midjourney, DALL-E, Adobe Firefly, Imagen, NovelAI, Sora, Runway Gen, Kling AI, and Pika Labs.
+
+## 4. Terminal CLI & Exit Codes
+
+Install via one line (Linux/macOS/Termux, Python 3 stdlib only):
+```sh
+curl -fsSL https://raw.githubusercontent.com/shivaay20005/media-metadata-remover/main/install.sh | sh
+```
+
+Commands:
+- `metadamedia scan <file...>` — inspect metadata & AI labels without modifying files.
+  - Exit code `0`: no AI label detected
+  - Exit code `2`: AI label detected
+  - Exit code `1`: file/format error
+- `metadamedia clean <file...> [-o DIR]` — losslessly strip metadata into `<name>_cleaned.<ext>` (never overwrites originals).
+  - Exit code `0`: all files cleaned
+  - Exit code `1`: one or more files failed
+- `metadamedia` (no args) — launch Tkinter Desktop GUI.
+
+## 5. Frequently Asked Questions (Direct Answers)
+
+- **Does MetadaMedia upload my photos or videos?**
+  No. The web edition runs 100% client-side in browser memory (`ArrayBuffer` / `Uint8Array`), and the Python CLI/GUI runs offline on your machine. Zero uploads, zero cookies, zero analytics.
+- **Does removing metadata reduce image or video quality?**
+  No, when using lossless mode on JPG, PNG, WebP, MP4, MOV, and M4V. Pixels and video frames are untouched.
+- **Can MetadaMedia remove SynthID or invisible pixel/audio watermarks?**
+  No. Invisible watermarks like SynthID live inside the pixel or audio waveform itself, not in metadata containers. MetadaMedia removes embedded metadata and provides a visual watermark editor (blur, pixelate, heal brush, crop) for visible marks.
+- **Does removing C2PA metadata stop TikTok, YouTube, or Meta from labeling AI content?**
+  Not necessarily. Platforms also use internal content-analysis models independent of file metadata. Users must still follow platform rules and applicable laws regarding disclosure of realistic AI-generated content.

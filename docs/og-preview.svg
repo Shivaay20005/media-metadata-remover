@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="MetadaMedia — Remove Metadata, EXIF, GPS &amp; C2PA AI Labels Free">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="85%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="12%" cy="85%" r="46%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#0284c7" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#orb1)"/>
+  <rect width="1200" height="630" fill="url(#orb2)"/>
+
+  <!-- Main Card -->
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#ffffff" fill-opacity="0.92" stroke="#bfdbfe" stroke-width="2"/>
+
+  <!-- Shield Icon -->
+  <g transform="translate(116, 122)">
+    <rect x="0" y="0" width="84" height="84" rx="22" fill="url(#accent)"/>
+    <path d="M42 18 L64 26 V44 C64 58 53 68 42 73 C31 68 20 58 20 44 V26 Z" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M33 44 L40 51 L52 38" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Eyebrow Pill -->
+  <rect x="224" y="138" width="380" height="34" rx="17" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="414" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#0369a1">100% CLIENT-SIDE · ZERO UPLOADS</text>
+
+  <!-- Headline -->
+  <text x="116" y="274" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="68" font-weight="800" letter-spacing="-2" fill="#0f172a">MetadaMedia</text>
+  <text x="116" y="336" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="36" font-weight="700" fill="url(#accent)">Strip EXIF, GPS, XMP &amp; C2PA AI Labels Losslessly</text>
+  <text x="116" y="388" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="500" fill="#475569">Inspect &amp; clean JPG, PNG, WebP, HEIC, MP4, MOV, WebM &amp; MKV — right in your browser or CLI.</text>
+
+  <!-- Pills -->
+  <g transform="translate(116, 434)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700">
+    <rect x="0" y="0" width="168" height="40" rx="20" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="84" y="25" text-anchor="middle" fill="#0369a1">LOSSLESS BINARY</text>
+
+    <rect x="184" y="0" width="176" height="40" rx="20" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="272" y="25" text-anchor="middle" fill="#0369a1">C2PA &amp; AI SCAN</text>
+
+    <rect x="376" y="0" width="212" height="40" rx="20" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="482" y="25" text-anchor="middle" fill="#0369a1">WATERMARK EDITOR</text>
+
+    <rect x="604" y="0" width="184" height="40" rx="20" fill="#0284c7"/>
+    <text x="696" y="25" text-anchor="middle" fill="#ffffff">WEB + CLI + GUI</text>
+  </g>
+
+  <text x="116" y="528" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="600" fill="#64748b">shivaay20005.github.io/media-metadata-remover  ·  Made with ♥ by Shivaay</text>
+</svg>
