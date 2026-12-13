@@ -24,7 +24,7 @@ jobs:
       - name: Stage static site artifacts
         run: |
           mkdir -p _site/docs
-          cp index.html robots.txt sitemap.xml llms.txt llms-full.txt _site/
+          cp index.html robots.txt sitemap.xml llms.txt llms-full.txt google5d99f2e56e4e81f2.html _site/
           cp -r docs/* _site/docs/
           touch _site/.nojekyll
 
